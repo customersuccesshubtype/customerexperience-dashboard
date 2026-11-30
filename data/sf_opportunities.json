@@ -1,6 +1,23 @@
 {
-  "last_updated": "2026-11-29 16:16 UTC",
+  "last_updated": "2026-11-30 20:14 UTC",
   "opportunities": [
+    {
+      "id": "006Sa00000u4vttIAA",
+      "name": "2027-R-VGRS-CA(WA)",
+      "type": "Renewal",
+      "stage": "Opportunity identified",
+      "is_closed": false,
+      "is_won": false,
+      "probability": 10.0,
+      "amount": 32886.0,
+      "arr": 32886.0,
+      "owner": "GTM Ops",
+      "cs_lead": "Julieta Mezza",
+      "account": "VOLKSWAGEN GROUP SPAIN",
+      "created": "2026-11-30",
+      "close_date": "2027-05-20",
+      "start_date": "2027-06-01"
+    },
     {
       "id": "006Sa00000tj7iRIAQ",
       "name": "2027-R-RACC-CA(WhatsApp, Webchat) - Servei Eficiència Energètica i AI Alma",
@@ -1107,23 +1124,6 @@
       "start_date": "2026-09-03"
     },
     {
-      "id": "006Sa00000n2tU3IAI",
-      "name": "2026-U-Wizz Air-Extra Languages (Georgian, Albanian, Arabic, and Bulgarian)",
-      "type": "Upsell",
-      "stage": "Opportunity identified",
-      "is_closed": false,
-      "is_won": false,
-      "probability": 10.0,
-      "amount": 3450.76,
-      "arr": 4544.16,
-      "owner": "Julieta Mezza",
-      "cs_lead": "Julieta Mezza",
-      "account": "Wizz Air",
-      "created": "2026-09-01",
-      "close_date": "2026-09-01",
-      "start_date": "2026-12-07"
-    },
-    {
       "id": "006Sa00000n2KBOIA2",
       "name": "2026-U-Securitas (Lead Gen)- Extra MAUs August 2026",
       "type": "Upsell",
@@ -1139,6 +1139,23 @@
       "created": "2026-09-01",
       "close_date": "2026-09-01",
       "start_date": "2026-09-01"
+    },
+    {
+      "id": "006Sa00000n2tU3IAI",
+      "name": "2026-U-Wizz Air-Extra Languages (Georgian, Albanian, Arabic, and Bulgarian)",
+      "type": "Upsell",
+      "stage": "Opportunity identified",
+      "is_closed": false,
+      "is_won": false,
+      "probability": 10.0,
+      "amount": 3450.76,
+      "arr": 4544.16,
+      "owner": "Julieta Mezza",
+      "cs_lead": "Julieta Mezza",
+      "account": "Wizz Air",
+      "created": "2026-09-01",
+      "close_date": "2026-09-01",
+      "start_date": "2026-12-07"
     },
     {
       "id": "006Sa00000misYxIAI",
