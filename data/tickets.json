@@ -1,15 +1,141 @@
 {
-  "last_updated": "2026-11-29 15:59 UTC",
+  "last_updated": "2026-11-30 19:55 UTC",
   "tickets": [
     {
+      "key": "PS-6895",
+      "summary": "Verisure FR - Adjust the csv file to send the campaign to the one shared by Moncif",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Aitor Casas",
+      "issuetype": "Task",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "resolutiondate": "",
+      "labels": [
+        "Verisure-FR"
+      ]
+    },
+    {
+      "key": "PS-6894",
+      "summary": "DABA - Enable and seed QA Conversation Evaluator suite",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Albert Gomariz",
+      "issuetype": "Task",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "resolutiondate": "",
+      "labels": [
+        "DABA"
+      ]
+    },
+    {
+      "key": "PS-6893",
+      "summary": "DABA - Genesys integration - some messages from Genesys fail to reach Hubtype",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Discovery Task",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "resolutiondate": "",
+      "labels": [
+        "DABA"
+      ]
+    },
+    {
+      "key": "PS-6892",
+      "summary": "[Air Europa] Webchat: mensaje de espera del handoff en negrita en mercados en inglés",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Bug",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "resolutiondate": "",
+      "labels": [
+        "AirEuropa"
+      ]
+    },
+    {
+      "key": "PS-6891",
+      "summary": "Daba - B2B - Desplegar un nuevo Organization id",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Aitor Casas",
+      "issuetype": "Task",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "resolutiondate": "",
+      "labels": [
+        "DABA"
+      ]
+    },
+    {
+      "key": "PS-6890",
+      "summary": "ALLIANZ_OSN_CAMPGNS_STAG - Update bot version to 0.58.0",
+      "status": "In production",
+      "status_category": "Done",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "resolutiondate": "",
+      "labels": [
+        "Allianz-OSN"
+      ]
+    },
+    {
+      "key": "PS-6889",
+      "summary": "DABA - Add tracking for Genesys Case ID in Tinybird",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Task",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "resolutiondate": "",
+      "labels": [
+        "DABA"
+      ]
+    },
+    {
+      "key": "PS-6888",
+      "summary": "Retorna - Implement Tool for \"Consultar Remesas\"",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "resolutiondate": "",
+      "labels": [
+        "Retorna"
+      ]
+    },
+    {
+      "key": "PS-6886",
+      "summary": "Ralph Lauren - get the product from an item ID or a link ",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-11-30",
+      "updated": "2026-11-30",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
       "key": "PS-6884",
-      "summary": "DABA - B2B staging and production",
+      "summary": "DABA - B2B staging and production bots",
       "status": "To Do",
       "status_category": "To Do",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-11-28",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -18,12 +144,12 @@
     {
       "key": "PS-6883",
       "summary": "DABA - B2B Phase 1",
-      "status": "Open",
+      "status": "To Do",
       "status_category": "To Do",
       "assignee": "Francisca Martelli",
       "issuetype": "Epic",
       "created": "2026-11-28",
-      "updated": "2026-11-28",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -32,12 +158,12 @@
     {
       "key": "PS-6882",
       "summary": "Allianz OSN - Update bot version to 0.58.0",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Allianz-OSN"
@@ -46,12 +172,12 @@
     {
       "key": "PS-6881",
       "summary": "Verisure Cita: dar el link de baja de comunicaciones cuando el cliente pide la baja",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In production",
+      "status_category": "Done",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "VerisureCita"
@@ -60,12 +186,12 @@
     {
       "key": "PS-6880",
       "summary": "Allianz OSN Campaigns: respuesta a STOP y publicar Flow Builder en producción",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Allianz_OSN"
@@ -74,12 +200,12 @@
     {
       "key": "PS-6879",
       "summary": "Air Europa - Eliminate Neuraltrust Integration",
-      "status": "To Do",
-      "status_category": "To Do",
-      "assignee": "Adrià Sastre",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -88,12 +214,12 @@
     {
       "key": "PS-6878",
       "summary": "Verisure Cita: nuevo agente con recorrido progresivo tras «Me interesa»",
-      "status": "In Progress",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-11-27",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "VerisureCita"
@@ -130,12 +256,12 @@
     {
       "key": "PS-6875",
       "summary": "Air Europa - Unify Portuguese language (Portugal and Brazil) as pt-PT",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "APPROVED FOR PRODUCTION",
+      "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-11-26",
-      "updated": "2026-11-26",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -172,12 +298,12 @@
     {
       "key": "PS-6872",
       "summary": "Occident - Discard cases in waiting with users offline",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-11-26",
-      "updated": "2026-11-26",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Occident"
@@ -214,12 +340,12 @@
     {
       "key": "PS-6868",
       "summary": "Ralph Lauren - BF ends soon campaign ",
-      "status": "In Review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-11-25",
-      "updated": "2026-11-26",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -242,12 +368,12 @@
     {
       "key": "PS-6866",
       "summary": "Alsa – Eliminar smart intent keywords de petición de agente y gestionar el handover desde el AI Agent",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-11-24",
-      "updated": "2026-11-24",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Alsa"
@@ -256,12 +382,12 @@
     {
       "key": "PS-6865",
       "summary": "[Air Europa] Webchat: guardar el country del usuario en mayúsculas en botonicOnInit",
-      "status": "APPROVED FOR PRODUCTION",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Bug",
       "created": "2026-11-24",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -284,12 +410,12 @@
     {
       "key": "PS-6863",
       "summary": "Euroriente - Revisar configuración del nuevo agente y realizar pruebas",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-11-24",
-      "updated": "2026-11-24",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Euroriente"
@@ -410,12 +536,12 @@
     {
       "key": "PS-6851",
       "summary": "Prompt Soledad - Prompt delivering raw buttons",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "irene callejas",
       "issuetype": "Bug",
       "created": "2026-11-19",
-      "updated": "2026-11-23",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Soledad"
@@ -480,12 +606,12 @@
     {
       "key": "PS-6846",
       "summary": "Allianz Partners - Documento de instrucciones de la API para Lambda (Volkswagen)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marta Marron",
       "issuetype": "Task",
       "created": "2026-11-18",
-      "updated": "2026-11-18",
+      "updated": "2026-11-29",
       "resolutiondate": "",
       "labels": [
         "AllianzPartners"
@@ -611,7 +737,7 @@
       "assignee": "Julieta Mezza",
       "issuetype": "Task",
       "created": "2026-11-18",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "NetBerry_COFA"
@@ -690,12 +816,12 @@
     {
       "key": "PS-6831",
       "summary": "Assegur - AI Agent for Accidentes",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Julieta Mezza",
       "issuetype": "Epic",
       "created": "2026-11-18",
-      "updated": "2026-11-22",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Assegur"
@@ -704,12 +830,12 @@
     {
       "key": "PS-6830",
       "summary": "Verisure Cita: el agente inventa visitas y manda al 910 a clientes que quieren la cerradura",
-      "status": "Ready to Deliver",
-      "status_category": "In Progress",
+      "status": "In production",
+      "status_category": "Done",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-11-18",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "VerisureCita"
@@ -774,12 +900,12 @@
     {
       "key": "PS-6825",
       "summary": "RibéSalat - Remove \"in_force\" polizas and <=25 polizas filters in response",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-11-17",
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "ribesalat"
@@ -872,12 +998,12 @@
     {
       "key": "PS-6818",
       "summary": "Air Europa - Configure variable with estimated waiting time in Flow builder",
-      "status": "Ready for review",
+      "status": "Waiting for customer",
       "status_category": "In Progress",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-11-17",
-      "updated": "2026-11-24",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -972,12 +1098,12 @@
     {
       "key": "PS-6811",
       "summary": "Ralph Lauren - Bicester 2: Holiday Workshops Set Up",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Andrea Talal Haidar",
       "issuetype": "Task",
       "created": "2026-11-16",
-      "updated": "2026-11-20",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Ralph-Lauren",
@@ -1308,12 +1434,12 @@
     {
       "key": "PS-6785",
       "summary": "Jetsmart - Compra de tickets - Ajuste precio bundles",
-      "status": "Ready to Deliver",
+      "status": "Waiting for customer",
       "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-11",
-      "updated": "2026-11-23",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -1364,12 +1490,12 @@
     {
       "key": "PS-6781",
       "summary": "DABA - New WISMO Implementation",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Epic",
       "created": "2026-11-11",
-      "updated": "2026-11-23",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -1406,12 +1532,12 @@
     {
       "key": "PS-6778",
       "summary": "Tendam - AI agents: queue check must use the user's channel (WhatsApp vs webchat)",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Closed",
+      "status_category": "Done",
       "assignee": "Marta Marron",
       "issuetype": "Task",
       "created": "2026-11-11",
-      "updated": "2026-11-18",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Tendam"
@@ -1546,12 +1672,12 @@
     {
       "key": "PS-6768",
       "summary": "JetSMART – Actualizar bots a Botonic 0.58 para habilitar el descarte de casos en bulk",
-      "status": "APPROVED FOR PRODUCTION",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-11-11",
-      "updated": "2026-11-16",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "JetSMART"
@@ -1788,12 +1914,12 @@
     {
       "key": "PS-6750",
       "summary": "Allianz ES - Talleres Excelentes - Organizar Campaigns V2 en staging y coordinar migración",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-11-07",
-      "updated": "2026-11-11",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Allianz"
@@ -1802,12 +1928,12 @@
     {
       "key": "PS-6749",
       "summary": "Fenie Energia - SF Integration At Cliente Bot",
-      "status": "Ready to Deliver",
-      "status_category": "In Progress",
+      "status": "In production",
+      "status_category": "Done",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-11-06",
-      "updated": "2026-11-20",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "FenieEnergia"
@@ -2208,12 +2334,12 @@
     {
       "key": "PS-6717",
       "summary": "Allianz ES - Cita Talleres Excelentes - Campañas V2",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marta Marron",
       "issuetype": "Epic",
       "created": "2026-11-02",
-      "updated": "2026-11-22",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Allianz"
@@ -2584,12 +2710,12 @@
     {
       "key": "PS-6690",
       "summary": "Jetsmart - Compra de tickets - Ajustes Rutas Chile",
-      "status": "APPROVED FOR PRODUCTION",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-10-29",
-      "updated": "2026-11-16",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -2654,12 +2780,12 @@
     {
       "key": "PS-6684",
       "summary": "DABA - WISMO Authentication and get client by telephone (1st part)",
-      "status": "Ready to Deliver",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-10-29",
-      "updated": "2026-11-23",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -2808,12 +2934,12 @@
     {
       "key": "PS-6673",
       "summary": "Tendam – Springfield - Caso resuelto sin envío a Inconcert (no se registra inconcert_case_sent)",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Bug",
       "created": "2026-10-28",
-      "updated": "2026-11-09",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Tendam"
@@ -3522,10 +3648,10 @@
       "summary": "Allianz Scan&Buy Auto - Dominio de Allianz: definición y registro CNAME de validación ACM",
       "status": "To Do",
       "status_category": "To Do",
-      "assignee": null,
+      "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-10-23",
-      "updated": "2026-11-10",
+      "updated": "2026-11-29",
       "resolutiondate": "",
       "labels": [
         "Allianz"
@@ -4192,12 +4318,12 @@
     {
       "key": "PS-6570",
       "summary": "Allianz Agentes - Configurar Flowbuilder para que el bot nunca responda nada",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Julieta Mezza",
       "issuetype": "Task",
       "created": "2026-10-19",
-      "updated": "2026-10-19",
+      "updated": "2026-11-29",
       "resolutiondate": "",
       "labels": [
         "Allianz-Agentes"
@@ -4515,12 +4641,12 @@
     {
       "key": "PS-6546",
       "summary": "Verisure ES - Funnel First - Chequeo de pertenencia a Televenta - Implementación",
-      "status": "APPROVED FOR PRODUCTION",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-10-16",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Verisure"
@@ -4543,12 +4669,12 @@
     {
       "key": "PS-6544",
       "summary": "Verisure ES - Chequeo de pertenencia a Televenta en conversaciones de WhatsApp",
-      "status": "Ready to Deliver",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Epic",
       "created": "2026-10-16",
-      "updated": "2026-11-27",
+      "updated": "2026-11-29",
       "resolutiondate": "",
       "labels": [
         "Verisure"
@@ -4941,12 +5067,12 @@
     {
       "key": "PS-6510",
       "summary": "Allianz Partners - Seguimiento de Gruas - QA",
-      "status": "Waiting for customer",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marta Marron",
       "issuetype": "Task",
       "created": "2026-10-14",
-      "updated": "2026-10-17",
+      "updated": "2026-11-29",
       "resolutiondate": "",
       "labels": [
         "AllianzPartners"
@@ -4955,12 +5081,12 @@
     {
       "key": "PS-6509",
       "summary": "Allianz Agentes - Crear primera template y sus flujos",
-      "status": "Waiting for customer",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": null,
       "issuetype": "Task",
       "created": "2026-10-14",
-      "updated": "2026-10-19",
+      "updated": "2026-11-29",
       "resolutiondate": "",
       "labels": [
         "Allianz-Agentes"
@@ -5067,12 +5193,12 @@
     {
       "key": "PS-6501",
       "summary": "DABA - WISMO AI Agent: implement order tools and prompt (after client validates flow)",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-10-13",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -5851,12 +5977,12 @@
     {
       "key": "PS-6443",
       "summary": "Allianz Spain - Proyecto campañas para agentes exclusivos (dentro de OSN)",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Julieta Mezza",
       "issuetype": "Epic",
       "created": "2026-10-06",
-      "updated": "2026-10-07",
+      "updated": "2026-11-29",
       "resolutiondate": "",
       "labels": [
         "Allianz-Agentes"
@@ -6793,12 +6919,12 @@
     {
       "key": "PS-6373",
       "summary": "Allianz Partners - Seguimiento Grua (Lambda)",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marta Marron",
       "issuetype": "Epic",
       "created": "2026-09-29",
-      "updated": "2026-09-30",
+      "updated": "2026-11-29",
       "resolutiondate": "",
       "labels": [
         "AllianzPartners"
@@ -8308,12 +8434,12 @@
     {
       "key": "PS-6263",
       "summary": "Ralph Lauren - feedback bicester instore",
-      "status": "Ready to Deliver",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-09-16",
-      "updated": "2026-10-06",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -9160,12 +9286,12 @@
     {
       "key": "PS-6200",
       "summary": "Allianz ES - Design Buy phase flow (\"Prima definitiva\") — Allianz ES Quote&Buy",
-      "status": "Ready to Deliver",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Vicky Correbo",
       "issuetype": "Task",
       "created": "2026-09-07",
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Allianz"
@@ -11089,12 +11215,12 @@
     {
       "key": "PS-6058",
       "summary": "Allianz ES - Quote Phase + AI scan",
-      "status": "Ready to Deliver",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Vicky Correbo",
       "issuetype": "Task",
       "created": "2026-07-31",
-      "updated": "2026-11-17",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Allianz"
@@ -11201,12 +11327,12 @@
     {
       "key": "PS-6050",
       "summary": "Sanitas Seguros - Sacar del desk (eliminar) las licencias que gestionaban seguros de salud (y no de Dental)",
-      "status": "Open",
-      "status_category": "To Do",
+      "status": "Closed",
+      "status_category": "Done",
       "assignee": "Julieta Mezza",
       "issuetype": "Task",
       "created": "2026-07-31",
-      "updated": "2026-11-16",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "Sanitas"
@@ -15857,12 +15983,12 @@
     {
       "key": "PS-5709",
       "summary": "Air Europa - Add values to AVA call (2)",
-      "status": "Done",
-      "status_category": "Done",
-      "assignee": "AI Agent Delivery",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-06-05",
-      "updated": "2026-11-27",
+      "updated": "2026-11-30",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -25066,12 +25192,12 @@
     {
       "key": "PS-5018",
       "summary": "Verisure IT - Implement Alis Callback API – Notify Alis When Case Goes to Attending",
-      "status": "Waiting for customer",
-      "status_category": "In Progress",
+      "status": "Closed",
+      "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-02-13",
-      "updated": "2026-11-27",
+      "updated": "2026-11-29",
       "resolutiondate": "",
       "labels": [
         "Verisure_IT"
