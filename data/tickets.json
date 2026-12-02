@@ -1,15 +1,128 @@
 {
-  "last_updated": "2026-11-30 19:55 UTC",
+  "last_updated": "2026-12-02 03:55 UTC",
   "tickets": [
+    {
+      "key": "PS-6903",
+      "summary": "[Retorna] Unhandled TypeError crashes Lambda on flow resolution (null CMS node)",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Francisca Martelli",
+      "issuetype": "Bug",
+      "created": "2026-12-01",
+      "updated": "2026-12-01",
+      "resolutiondate": "",
+      "labels": [
+        "Retorna",
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-6902",
+      "summary": "Soledad - mocked confirmation staging",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Lorena Sánchez-Toril Nicolás",
+      "issuetype": "Task",
+      "created": "2026-12-01",
+      "updated": "2026-12-01",
+      "resolutiondate": "",
+      "labels": [
+        "Soledad"
+      ]
+    },
+    {
+      "key": "PS-6901",
+      "summary": "Generalitat - SOC - Update bot to latest version",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Task",
+      "created": "2026-12-01",
+      "updated": "2026-12-01",
+      "resolutiondate": "",
+      "labels": [
+        "SOC"
+      ]
+    },
+    {
+      "key": "PS-6900",
+      "summary": "Generalitat Turisme - Facilitar snippet html al cliente que quiere hacer pruebas del mismo en una intranet",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Aitor Casas",
+      "issuetype": "Task",
+      "created": "2026-12-01",
+      "updated": "2026-12-01",
+      "resolutiondate": "",
+      "labels": [
+        "Generalitat-Turisme"
+      ]
+    },
+    {
+      "key": "PS-6899",
+      "summary": "Generalitat Turisme - Investigar el estado del canal de Telegram del bot",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Aitor Casas",
+      "issuetype": "Task",
+      "created": "2026-12-01",
+      "updated": "2026-12-01",
+      "resolutiondate": "",
+      "labels": [
+        "Generalitat-Turisme"
+      ]
+    },
+    {
+      "key": "PS-6898",
+      "summary": "Michael Kors - Warranty Flow webview - Tracking",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Lorena Sánchez-Toril Nicolás",
+      "issuetype": "Task",
+      "created": "2026-12-01",
+      "updated": "2026-12-01",
+      "resolutiondate": "",
+      "labels": [
+        "Michael-Kors"
+      ]
+    },
+    {
+      "key": "PS-6897",
+      "summary": "Air Europa - Review if we are sending all data to AVA and add the same to the Get token call",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Task",
+      "created": "2026-12-01",
+      "updated": "2026-12-01",
+      "resolutiondate": "",
+      "labels": [
+        "AirEuropa"
+      ]
+    },
+    {
+      "key": "PS-6896",
+      "summary": "Tendam staging: cierre en bulk en los handoffs de WhatsApp (igual que webchat, sin template)",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Aitor Casas",
+      "issuetype": "Task",
+      "created": "2026-12-01",
+      "updated": "2026-12-01",
+      "resolutiondate": "",
+      "labels": [
+        "Tendam"
+      ]
+    },
     {
       "key": "PS-6895",
       "summary": "Verisure FR - Adjust the csv file to send the campaign to the one shared by Moncif",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Verisure-FR"
@@ -18,12 +131,12 @@
     {
       "key": "PS-6894",
       "summary": "DABA - Enable and seed QA Conversation Evaluator suite",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Closed",
+      "status_category": "Done",
       "assignee": "Albert Gomariz",
       "issuetype": "Task",
       "created": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -32,12 +145,12 @@
     {
       "key": "PS-6893",
       "summary": "DABA - Genesys integration - some messages from Genesys fail to reach Hubtype",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "Adrià Sastre",
       "issuetype": "Discovery Task",
       "created": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -88,12 +201,12 @@
     {
       "key": "PS-6889",
       "summary": "DABA - Add tracking for Genesys Case ID in Tinybird",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -116,12 +229,12 @@
     {
       "key": "PS-6886",
       "summary": "Ralph Lauren - get the product from an item ID or a link ",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-11-30",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -130,12 +243,12 @@
     {
       "key": "PS-6884",
       "summary": "DABA - B2B staging and production bots",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-11-28",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -205,7 +318,7 @@
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-11-27",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -270,12 +383,12 @@
     {
       "key": "PS-6874",
       "summary": "Allianz Scan&Buy Auto - Trackings",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "Albert Gomariz",
       "issuetype": "Task",
       "created": "2026-11-26",
-      "updated": "2026-11-26",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Allianz"
@@ -326,12 +439,12 @@
     {
       "key": "PS-6869",
       "summary": "Guess - Map \"CI\" country as \"IC\" in Salesforce",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-11-25",
-      "updated": "2026-11-27",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Guess"
@@ -368,12 +481,12 @@
     {
       "key": "PS-6866",
       "summary": "Alsa – Eliminar smart intent keywords de petición de agente y gestionar el handover desde el AI Agent",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-11-24",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Alsa"
@@ -410,12 +523,12 @@
     {
       "key": "PS-6863",
       "summary": "Euroriente - Revisar configuración del nuevo agente y realizar pruebas",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-11-24",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Euroriente"
@@ -452,12 +565,12 @@
     {
       "key": "PS-6859",
       "summary": "Bot Template - Add core AI Agent tools by default in bot template",
-      "status": "In Progress",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Discovery Task",
       "created": "2026-11-20",
-      "updated": "2026-11-27",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Internal"
@@ -466,12 +579,12 @@
     {
       "key": "PS-6858",
       "summary": "Bot-core - Add shared AI Agent tools",
-      "status": "Ready for review",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-11-20",
-      "updated": "2026-11-27",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Internal"
@@ -970,12 +1083,12 @@
     {
       "key": "PS-6820",
       "summary": "Verisure France - Retention project (Campaigns V2)",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Marta Marron",
       "issuetype": "Epic",
       "created": "2026-11-17",
-      "updated": "2026-11-22",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Verisure-FR"
@@ -1928,12 +2041,12 @@
     {
       "key": "PS-6749",
       "summary": "Fenie Energia - SF Integration At Cliente Bot",
-      "status": "In production",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-11-06",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "FenieEnergia"
@@ -3604,12 +3717,12 @@
     {
       "key": "PS-6623",
       "summary": "Michael Kors - Warranty Flow webview - Development",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-10-24",
-      "updated": "2026-11-25",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -4576,7 +4689,7 @@
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-10-16",
-      "updated": "2026-11-05",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -5039,12 +5152,12 @@
     {
       "key": "PS-6512",
       "summary": "Allianz Spain - Scan & Buy Hogar - Design proposal",
-      "status": "In Progress",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "Vicky Correbo",
       "issuetype": "Task",
       "created": "2026-10-14",
-      "updated": "2026-11-04",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Allianz"
@@ -15983,12 +16096,12 @@
     {
       "key": "PS-5709",
       "summary": "Air Europa - Add values to AVA call (2)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-06-05",
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -24884,12 +24997,12 @@
     {
       "key": "PS-5042",
       "summary": "Generalitat - Turisme - Incluir AI Agent en bot Staging",
-      "status": "Done",
-      "status_category": "Done",
+      "status": "Ready to Deliver",
+      "status_category": "In Progress",
       "assignee": "Francisca Martelli",
       "issuetype": "Epic",
       "created": "2026-02-17",
-      "updated": "2026-02-28",
+      "updated": "2026-12-01",
       "resolutiondate": "",
       "labels": [
         "Generalitat-Turisme"
