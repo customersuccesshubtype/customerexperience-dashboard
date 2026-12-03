@@ -48138,5 +48138,187 @@
       }
     },
     "date": "2026-12-02"
+  },
+  {
+    "total_open": 210,
+    "total_done": 5096,
+    "total": 5306,
+    "by_status": {
+      "To Do": 74,
+      "Done": 4177,
+      "In Progress": 30,
+      "Ready for review": 66,
+      "Waiting for info": 5,
+      "Ready to Deliver": 9,
+      "Closed": 919,
+      "In production": 1,
+      "Open": 31,
+      "Waiting for customer": 9,
+      "Waiting for Product": 1,
+      "In Review": 1
+    },
+    "by_assignee": {
+      "Lorena Sánchez-Toril Nicolás": {
+        "open": 23,
+        "done": 435,
+        "in_progress": 3
+      },
+      "Aitor Casas": {
+        "open": 7,
+        "done": 425,
+        "in_progress": 1
+      },
+      "irene callejas": {
+        "open": 8,
+        "done": 179,
+        "in_progress": 3
+      },
+      "Marco Gallego Ropero": {
+        "open": 16,
+        "done": 78,
+        "in_progress": 1
+      },
+      "Marta Marron": {
+        "open": 10,
+        "done": 182,
+        "in_progress": 1
+      },
+      "Adrià Sastre": {
+        "open": 21,
+        "done": 826,
+        "in_progress": 6
+      },
+      "Julieta Mezza": {
+        "open": 10,
+        "done": 129,
+        "in_progress": 4
+      },
+      "Francisca Martelli": {
+        "open": 4,
+        "done": 52,
+        "in_progress": 3
+      },
+      "Albert Gomariz": {
+        "open": 0,
+        "done": 456,
+        "in_progress": 1
+      },
+      "AI Agent Delivery": {
+        "open": 5,
+        "done": 94,
+        "in_progress": 0
+      },
+      "Andrea Talal Haidar": {
+        "open": 1,
+        "done": 138,
+        "in_progress": 1
+      },
+      "Pep Alonso": {
+        "open": 22,
+        "done": 329,
+        "in_progress": 2
+      },
+      "Unassigned": {
+        "open": 66,
+        "done": 370,
+        "in_progress": 2
+      },
+      "Vicky Correbo": {
+        "open": 4,
+        "done": 31,
+        "in_progress": 2
+      },
+      "Marçal Garcia": {
+        "open": 0,
+        "done": 2,
+        "in_progress": 0
+      },
+      "Wei Wu": {
+        "open": 0,
+        "done": 3,
+        "in_progress": 0
+      },
+      "Alexander Skalatskiy": {
+        "open": 0,
+        "done": 160,
+        "in_progress": 0
+      },
+      "Evgeni Slavyanov": {
+        "open": 0,
+        "done": 124,
+        "in_progress": 0
+      },
+      "Patrícia Sánchez": {
+        "open": 0,
+        "done": 11,
+        "in_progress": 0
+      },
+      "Sergi Sorigue": {
+        "open": 0,
+        "done": 1,
+        "in_progress": 0
+      },
+      "María Sánchez": {
+        "open": 0,
+        "done": 43,
+        "in_progress": 0
+      },
+      "eric": {
+        "open": 0,
+        "done": 3,
+        "in_progress": 0
+      },
+      "Jonatan Rojas": {
+        "open": 0,
+        "done": 287,
+        "in_progress": 0
+      },
+      "Adonai Domínguez": {
+        "open": 0,
+        "done": 190,
+        "in_progress": 0
+      },
+      "Alex Gimenez Saludes": {
+        "open": 0,
+        "done": 208,
+        "in_progress": 0
+      },
+      "aplanas": {
+        "open": 0,
+        "done": 123,
+        "in_progress": 0
+      },
+      "Eric Lozano": {
+        "open": 0,
+        "done": 2,
+        "in_progress": 0
+      },
+      "mftoro": {
+        "open": 0,
+        "done": 97,
+        "in_progress": 0
+      },
+      "Pau": {
+        "open": 0,
+        "done": 9,
+        "in_progress": 0
+      },
+      "Carlos Lorenzo": {
+        "open": 0,
+        "done": 104,
+        "in_progress": 0
+      },
+      "Francesc Corden": {
+        "open": 0,
+        "done": 3,
+        "in_progress": 0
+      },
+      "Oriol Raventos": {
+        "open": 0,
+        "done": 2,
+        "in_progress": 0
+      }
+    },
+    "date": "2026-12-03"
   }
 ]
