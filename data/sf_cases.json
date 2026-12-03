@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-02 04:28 UTC",
+  "last_updated": "2026-12-03 09:02 UTC",
   "cases": [
     {
-      "id": "500Sa00001ClLmPIAV",
-      "case_number": "00025591",
-      "subject": "Peticiones de mejora: reporting, cierre automático y visualización del teléfono",
+      "id": "500Sa00001CsJWEIA3",
+      "case_number": "00025593",
+      "subject": "Mensajes antiguos en las conversaciones de webchat",
       "status": "New",
       "priority": "Low",
       "is_closed": false,
@@ -19,9 +19,53 @@
       "is_critical": "L4",
       "escalated_team": "",
       "resolution_time": "",
-      "created": "2026-12-01",
+      "created": "2026-12-02",
       "closed": "",
-      "last_modified": "2026-12-01"
+      "last_modified": "2026-12-02"
+    },
+    {
+      "id": "500Sa00001CoIDhIAN",
+      "case_number": "00025592",
+      "subject": "Lead extraviado",
+      "status": "Closed",
+      "priority": "Low",
+      "is_closed": true,
+      "is_escalated": false,
+      "owner": "Aitor Casas",
+      "account": "Verisure Spain Lead Gen",
+      "origin": "Inbound",
+      "type": "Task",
+      "feeling": "",
+      "issue_type": "Informes",
+      "channel": "Email",
+      "is_critical": "L4",
+      "escalated_team": "",
+      "resolution_time": "1. <6h",
+      "created": "2026-12-02",
+      "closed": "2026-12-02",
+      "last_modified": "2026-12-02"
+    },
+    {
+      "id": "500Sa00001ClLmPIAV",
+      "case_number": "00025591",
+      "subject": "Peticiones de mejora: reporting, cierre automático y visualización del teléfono",
+      "status": "Closed",
+      "priority": "Low",
+      "is_closed": true,
+      "is_escalated": false,
+      "owner": "Aitor Casas",
+      "account": "Occident",
+      "origin": "Inbound",
+      "type": "Feature Request",
+      "feeling": "",
+      "issue_type": "Informes",
+      "channel": "Email",
+      "is_critical": "L4",
+      "escalated_team": "",
+      "resolution_time": "5. >36h",
+      "created": "2026-12-01",
+      "closed": "2026-12-03",
+      "last_modified": "2026-12-03"
     },
     {
       "id": "500Sa00001CiwdgIAB",
@@ -218,8 +262,8 @@
       "escalated_team": "",
       "resolution_time": "5. >36h",
       "created": "2026-11-27",
-      "closed": "2026-12-01",
-      "last_modified": "2026-12-01"
+      "closed": "2026-12-02",
+      "last_modified": "2026-12-02"
     },
     {
       "id": "500Sa00001CNwlRIAT",
@@ -7042,8 +7086,8 @@
       "last_modified": "2026-08-06"
     },
     {
-      "id": "500Sa00000yDh4fIAC",
-      "case_number": "00025218",
+      "id": "500Sa00000yEAHtIAO",
+      "case_number": "00025217",
       "subject": "Password reset request",
       "status": "Closed",
       "priority": "Low",
@@ -7064,8 +7108,8 @@
       "last_modified": "2026-08-05"
     },
     {
-      "id": "500Sa00000yEAHtIAO",
-      "case_number": "00025217",
+      "id": "500Sa00000yDh4fIAC",
+      "case_number": "00025218",
       "subject": "Password reset request",
       "status": "Closed",
       "priority": "Low",
