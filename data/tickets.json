@@ -1,11 +1,137 @@
 {
-  "last_updated": "2026-12-03 08:39 UTC",
+  "last_updated": "2026-12-04 15:39 UTC",
   "tickets": [
+    {
+      "key": "PS-6938",
+      "summary": "Ecopiezas - Revertir mensaje de puente festivo (4-8 dic) antes del miércoles 9 a las 15:20",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Aitor Casas",
+      "issuetype": "Task",
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "resolutiondate": "",
+      "labels": [
+        "Ecopiezas"
+      ]
+    },
+    {
+      "key": "PS-6937",
+      "summary": "Wizz Air - Review which API responses we are filtering as \"otherwise\" in the flow \"Refund Status - Response\"",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "resolutiondate": "",
+      "labels": [
+        "WizzAir"
+      ]
+    },
+    {
+      "key": "PS-6936",
+      "summary": "Occident - Review if we have received user data in this webchat cases",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Bug",
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "resolutiondate": "",
+      "labels": [
+        "Occident"
+      ]
+    },
+    {
+      "key": "PS-6935",
+      "summary": "Occident - Review if its possible to autocomplete the variable name in welcome Hubtype Template ",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Aitor Casas",
+      "issuetype": "Task",
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "resolutiondate": "",
+      "labels": [
+        "Occident"
+      ]
+    },
+    {
+      "key": "PS-6934",
+      "summary": "Fenie Energia - At al Cliente - Send Automated Conversations to Salesforce",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Lorena Sánchez-Toril Nicolás",
+      "issuetype": "Task",
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "resolutiondate": "",
+      "labels": [
+        "FenieEnergia"
+      ]
+    },
+    {
+      "key": "PS-6933",
+      "summary": "DABA - Send BSUID as fallback when phone number is hidden in Genesys message sending",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Task",
+      "created": "2026-12-04",
+      "updated": "2026-12-04",
+      "resolutiondate": "",
+      "labels": [
+        "DABA"
+      ]
+    },
+    {
+      "key": "PS-6931",
+      "summary": "Rag  & Bone - Add new languages to the bot (variables)",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Marco Gallego Ropero",
+      "issuetype": "Task",
+      "created": "2026-12-03",
+      "updated": "2026-12-04",
+      "resolutiondate": "",
+      "labels": [
+        "Rag&Bone"
+      ]
+    },
+    {
+      "key": "PS-6930",
+      "summary": "Guess - Add new languages to the bot (variables)",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Marco Gallego Ropero",
+      "issuetype": "Task",
+      "created": "2026-12-03",
+      "updated": "2026-12-04",
+      "resolutiondate": "",
+      "labels": [
+        "Guess"
+      ]
+    },
+    {
+      "key": "PS-6929",
+      "summary": "AI Agent Delivery - Add reviewer",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Pep Alonso",
+      "issuetype": "Task",
+      "created": "2026-12-03",
+      "updated": "2026-12-03",
+      "resolutiondate": "",
+      "labels": [
+        "Internal"
+      ]
+    },
     {
       "key": "PS-6928",
       "summary": "Multi - try all APIs pointing to pre environment",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-03",
@@ -32,8 +158,8 @@
     {
       "key": "PS-6926",
       "summary": "Ralph Lauren - Feasibility & support hours: PROD Tag Data file changes (engaged conversations + real phone numbers)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Ready for review",
+      "status_category": "In Progress",
       "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-12-02",
@@ -107,7 +233,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -116,15 +242,16 @@
     {
       "key": "PS-6920",
       "summary": "[Tendam - Cortefiel] Node with contentID 'agent_wismo' not found",
-      "status": "Done",
-      "status_category": "Done",
+      "status": "To Do",
+      "status_category": "To Do",
       "assignee": "Marta Marron",
       "issuetype": "Bug",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "resolutiondate": "",
       "labels": [
-        "Tendam"
+        "Tendam",
+        "production-error-log"
       ]
     },
     {
@@ -135,38 +262,41 @@
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "resolutiondate": "",
       "labels": [
-        "Guess"
+        "Guess",
+        "production-error-log"
       ]
     },
     {
       "key": "PS-6918",
       "summary": "[Occident] Node with contentID 'queue_status_GC' not found",
-      "status": "Waiting for info",
-      "status_category": "In Progress",
+      "status": "To Do",
+      "status_category": "To Do",
       "assignee": "Julieta Mezza",
       "issuetype": "Bug",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "resolutiondate": "",
       "labels": [
-        "Occident"
+        "Occident",
+        "production-error-log"
       ]
     },
     {
       "key": "PS-6917",
       "summary": "[Assegur] Node with contentID 'USER_COMMENT_ANSWER' not found",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Bug",
       "created": "2026-12-02",
       "updated": "2026-12-03",
       "resolutiondate": "",
       "labels": [
-        "Assegur"
+        "Assegur",
+        "production-error-log"
       ]
     },
     {
@@ -177,10 +307,11 @@
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "resolutiondate": "",
       "labels": [
-        "Retorna"
+        "Retorna",
+        "production-error-log"
       ]
     },
     {
@@ -191,10 +322,11 @@
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "resolutiondate": "",
       "labels": [
-        "AirEuropa"
+        "AirEuropa",
+        "production-error-log"
       ]
     },
     {
@@ -205,10 +337,11 @@
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "resolutiondate": "",
       "labels": [
-        "WizzAir"
+        "WizzAir",
+        "production-error-log"
       ]
     },
     {
@@ -219,38 +352,41 @@
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "resolutiondate": "",
       "labels": [
-        "JetSmart"
+        "JetSmart",
+        "production-error-log"
       ]
     },
     {
       "key": "PS-6912",
       "summary": "[WizzAir] Flow Builder node resolution failures — 'UPSELLS_BOT_ACTION' and other missing nodes",
-      "status": "Waiting for info",
+      "status": "In Progress",
       "status_category": "In Progress",
-      "assignee": "Adrià Sastre",
+      "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "resolutiondate": "",
       "labels": [
-        "WizzAir"
+        "WizzAir",
+        "production-error-log"
       ]
     },
     {
       "key": "PS-6911",
       "summary": "[JetSMART] Flow Builder node resolution failures — high-volume 'Node with id not found' errors",
-      "status": "Ready to Deliver",
-      "status_category": "In Progress",
+      "status": "To Do",
+      "status_category": "To Do",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "resolutiondate": "",
       "labels": [
-        "JetSmart"
+        "JetSmart",
+        "production-error-log"
       ]
     },
     {
@@ -270,12 +406,12 @@
     {
       "key": "PS-6909",
       "summary": "Air Europa - Change the way we are showing estimated waiting time when it's more than a minute",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -298,12 +434,12 @@
     {
       "key": "PS-6907",
       "summary": "Air Europa 40Years - Update to 0.58 + Import default AI tools",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -312,12 +448,12 @@
     {
       "key": "PS-6906",
       "summary": "Verisure Cita - Import default AI tools",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "In production",
+      "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "resolutiondate": "",
       "labels": [
         "VerisureCita"
@@ -326,12 +462,12 @@
     {
       "key": "PS-6905",
       "summary": "[Retorna] Flow Builder 'Node with id: null not found' — missing start nodes causing high-volume errors (critical)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "resolutiondate": "",
       "labels": [
         "Retorna",
@@ -384,12 +520,12 @@
     {
       "key": "PS-6901",
       "summary": "Generalitat - SOC - Update bot to latest version",
-      "status": "To Do",
-      "status_category": "To Do",
-      "assignee": "Adrià Sastre",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-01",
-      "updated": "2026-12-01",
+      "updated": "2026-12-04",
       "resolutiondate": "",
       "labels": [
         "SOC"
@@ -440,12 +576,12 @@
     {
       "key": "PS-6897",
       "summary": "Air Europa - Review if we are sending all data to AVA and add the same to the Get token call",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "In production",
+      "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-01",
-      "updated": "2026-12-02",
+      "updated": "2026-12-03",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -664,12 +800,12 @@
     {
       "key": "PS-6879",
       "summary": "Air Europa - Eliminate Neuraltrust Integration",
-      "status": "Ready for review",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-11-27",
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -1042,12 +1178,12 @@
     {
       "key": "PS-6848",
       "summary": "Rag&Bone - Add Catalán-Vasco-Gallego in flowbuilder",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Francisca Martelli",
       "issuetype": "Task",
       "created": "2026-11-18",
-      "updated": "2026-11-22",
+      "updated": "2026-12-04",
       "resolutiondate": "",
       "labels": [
         "Rag&Bone"
@@ -1056,12 +1192,12 @@
     {
       "key": "PS-6847",
       "summary": "GUESS - Add Catalán-Vasco-Gallego in flowbuilder",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Francisca Martelli",
       "issuetype": "Task",
       "created": "2026-11-18",
-      "updated": "2026-11-22",
+      "updated": "2026-12-04",
       "resolutiondate": "",
       "labels": [
         "Guess"
@@ -16447,12 +16583,12 @@
     {
       "key": "PS-5709",
       "summary": "Air Europa - Add values to AVA call (2)",
-      "status": "Done",
-      "status_category": "Done",
-      "assignee": "Adrià Sastre",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-06-05",
-      "updated": "2026-12-01",
+      "updated": "2026-12-03",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
