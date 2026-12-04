@@ -1,6 +1,40 @@
 {
-  "last_updated": "2026-12-03 09:02 UTC",
+  "last_updated": "2026-12-04 15:57 UTC",
   "opportunities": [
+    {
+      "id": "006Sa00000uMNs9IAG",
+      "name": "2026-U-Tendam - 10 additional licenses (3rd batch) November 2026 to February 2027",
+      "type": "Upsell",
+      "stage": "Closed Won",
+      "is_closed": true,
+      "is_won": true,
+      "probability": 100.0,
+      "amount": 952.2,
+      "arr": 3808.8,
+      "owner": "Marta Marron",
+      "cs_lead": "Marta Marron",
+      "account": "Tendam (Cortefiel)",
+      "created": "2026-12-03",
+      "close_date": "2026-12-03",
+      "start_date": "2026-11-12"
+    },
+    {
+      "id": "006Sa00000uKwMBIA0",
+      "name": "2026-U-Fenie Energia-Ampliación provisión WhatsApp (nuevas tarifas Meta) Nov 2026 - Abr 2027",
+      "type": "Upsell",
+      "stage": "Opportunity identified",
+      "is_closed": false,
+      "is_won": false,
+      "probability": 10.0,
+      "amount": 2466.48,
+      "arr": 0.0,
+      "owner": "Francisca Martelli",
+      "cs_lead": "Francisca Martelli",
+      "account": "Fenie Energia",
+      "created": "2026-12-03",
+      "close_date": "2026-12-11",
+      "start_date": "2026-11-01"
+    },
     {
       "id": "006Sa00000uHe42IAC",
       "name": "2027-U-Ralph Lauren-UK - New Scope Customer Success Premium",
@@ -257,23 +291,6 @@
       "start_date": "2026-12-01"
     },
     {
-      "id": "006Sa00000tMKGYIA4",
-      "name": "2027-R-Michael-Kors",
-      "type": "Renewal",
-      "stage": "Opportunity identified",
-      "is_closed": false,
-      "is_won": false,
-      "probability": 10.0,
-      "amount": null,
-      "arr": 0.0,
-      "owner": "Marta Marron",
-      "cs_lead": "Marta Marron",
-      "account": "Michael Kors Group",
-      "created": "2026-11-16",
-      "close_date": "2027-11-01",
-      "start_date": "2027-11-15"
-    },
-    {
       "id": "006Sa00000tEreIIAS",
       "name": "2026-U-Tendam - 20 additional licenses November 2026 to February 2027",
       "type": "Upsell",
@@ -306,23 +323,6 @@
       "created": "2026-11-12",
       "close_date": "2026-11-12",
       "start_date": "2026-11-01"
-    },
-    {
-      "id": "006Sa00000t7iavIAA",
-      "name": "2026-U-Verisure-Cita-Single Sign On",
-      "type": "Upsell",
-      "stage": "Opportunity identified",
-      "is_closed": false,
-      "is_won": false,
-      "probability": 10.0,
-      "amount": 2400.0,
-      "arr": 2400.0,
-      "owner": "Marta Marron",
-      "cs_lead": "Marta Marron",
-      "account": "Verisure Spain Lead Gen",
-      "created": "2026-11-11",
-      "close_date": "2026-11-16",
-      "start_date": "2026-11-16"
     },
     {
       "id": "006Sa00000t4bMHIAY",
@@ -566,17 +566,17 @@
       "id": "006Sa00000sHHWnIAO",
       "name": "2027-R-Michael-Kors",
       "type": "Renewal",
-      "stage": "Closed Won",
-      "is_closed": true,
-      "is_won": true,
-      "probability": 100.0,
+      "stage": "Opportunity identified",
+      "is_closed": false,
+      "is_won": false,
+      "probability": 10.0,
       "amount": 197895.9996,
       "arr": 197896.0,
       "owner": "Marta Marron",
       "cs_lead": "Marta Marron",
       "account": "Michael Kors Group",
       "created": "2026-11-01",
-      "close_date": "2026-11-16",
+      "close_date": "2027-11-15",
       "start_date": "2027-11-15"
     },
     {
@@ -853,7 +853,7 @@
     },
     {
       "id": "006Sa00000q4vwFIAQ",
-      "name": "2026-U-Allianz ES-Formulario Seguro de Patinetes",
+      "name": "2027-U-Allianz ES-Formulario Seguro de Patinetes",
       "type": "Upsell",
       "stage": "Opportunity identified",
       "is_closed": false,
@@ -865,7 +865,7 @@
       "cs_lead": "Marta Marron",
       "account": "Allianz Spain",
       "created": "2026-10-08",
-      "close_date": "2026-07-31",
+      "close_date": "2027-03-31",
       "start_date": "2026-08-01"
     },
     {
@@ -1205,7 +1205,7 @@
       "cs_lead": "Marta Marron",
       "account": "Allianz Partners",
       "created": "2026-09-10",
-      "close_date": "2026-02-09",
+      "close_date": "2026-11-16",
       "start_date": "2026-11-16"
     },
     {
@@ -1222,7 +1222,7 @@
       "cs_lead": "Marta Marron",
       "account": "Servei Emergencies Mèdiques (SEM)",
       "created": "2026-09-08",
-      "close_date": "2026-09-08",
+      "close_date": "2027-09-08",
       "start_date": "2027-11-01"
     },
     {
@@ -1545,7 +1545,7 @@
       "cs_lead": "Marta Marron",
       "account": "RACC",
       "created": "2026-07-31",
-      "close_date": "2026-07-31",
+      "close_date": "2027-07-31",
       "start_date": "2027-07-15"
     },
     {
@@ -1564,23 +1564,6 @@
       "created": "2026-07-30",
       "close_date": "2026-07-31",
       "start_date": "2026-08-01"
-    },
-    {
-      "id": "006Sa00000l77wOIAQ",
-      "name": "2027-R-Allianz ES-Contact Center",
-      "type": "Renewal",
-      "stage": "Opportunity identified",
-      "is_closed": false,
-      "is_won": false,
-      "probability": 10.0,
-      "amount": 148160.04,
-      "arr": 138410.04,
-      "owner": "Marta Marron",
-      "cs_lead": "Marta Marron",
-      "account": "Allianz Spain",
-      "created": "2026-07-30",
-      "close_date": "2026-07-30",
-      "start_date": "2027-08-01"
     },
     {
       "id": "006Sa00000l6XMZIA2",
@@ -1630,7 +1613,7 @@
       "cs_lead": "Francisca Martelli",
       "account": "DABA (Nespresso)",
       "created": "2026-07-28",
-      "close_date": "2026-07-27",
+      "close_date": "2027-07-27",
       "start_date": "2027-07-28"
     },
     {
@@ -1766,7 +1749,7 @@
       "cs_lead": "Marta Marron",
       "account": "Allianz Spain",
       "created": "2026-07-16",
-      "close_date": "2026-07-16",
+      "close_date": "2027-07-16",
       "start_date": "2027-08-01"
     },
     {
@@ -1851,7 +1834,7 @@
       "cs_lead": "Julieta Mezza",
       "account": "Wizz Air",
       "created": "2026-07-10",
-      "close_date": "2026-07-09",
+      "close_date": "2027-07-09",
       "start_date": "2027-07-08"
     },
     {
@@ -1868,7 +1851,7 @@
       "cs_lead": "Marta Marron",
       "account": "Allianz Partners",
       "created": "2026-07-10",
-      "close_date": "2026-06-29",
+      "close_date": "2027-06-29",
       "start_date": "2027-08-01"
     },
     {
@@ -1892,17 +1875,17 @@
       "id": "006Sa00000jhSSEIA2",
       "name": "2026-U-Alsa-Salesforce integration",
       "type": "Upsell",
-      "stage": "Opportunity identified",
-      "is_closed": false,
+      "stage": "Closed Lost",
+      "is_closed": true,
       "is_won": false,
-      "probability": 10.0,
+      "probability": 0.0,
       "amount": 6441.25,
       "arr": 4800.0,
       "owner": "Marta Marron",
       "cs_lead": "",
       "account": "Alsa",
       "created": "2026-07-07",
-      "close_date": "2026-07-07",
+      "close_date": "2026-12-04",
       "start_date": "2026-08-01"
     },
     {
@@ -2040,23 +2023,6 @@
       "created": "2026-07-01",
       "close_date": "2026-07-27",
       "start_date": "2026-07-30"
-    },
-    {
-      "id": "006Sa00000isFX1IAM",
-      "name": "2026-C-GUESS-Changes in Webchat",
-      "type": "Consultancy",
-      "stage": "Opportunity identified",
-      "is_closed": false,
-      "is_won": false,
-      "probability": 10.0,
-      "amount": 300.0,
-      "arr": 0.0,
-      "owner": "Marta Marron",
-      "cs_lead": "Francisca Martelli",
-      "account": "GUESS",
-      "created": "2026-06-25",
-      "close_date": "2026-06-11",
-      "start_date": "2026-07-04"
     },
     {
       "id": "006Sa00000iRSWjIAO",
@@ -2293,7 +2259,7 @@
       "cs_lead": "Marta Marron",
       "account": "Generalitat de Catalunya",
       "created": "2026-05-21",
-      "close_date": "2026-05-21",
+      "close_date": "2027-05-21",
       "start_date": "2027-04-01"
     },
     {
@@ -2463,7 +2429,7 @@
       "cs_lead": "Marta Marron",
       "account": "Generalitat de Catalunya",
       "created": "2026-04-06",
-      "close_date": "2026-03-26",
+      "close_date": "2027-03-26",
       "start_date": "2027-04-01"
     },
     {
@@ -2582,7 +2548,7 @@
       "cs_lead": "Marta Marron",
       "account": "Generalitat de Catalunya",
       "created": "2026-03-20",
-      "close_date": "2026-03-20",
+      "close_date": "2027-03-20",
       "start_date": "2027-04-01"
     },
     {
@@ -2650,7 +2616,7 @@
       "cs_lead": "María Sánchez",
       "account": "Tendam (Cortefiel)",
       "created": "2026-03-11",
-      "close_date": "2026-03-11",
+      "close_date": "2027-03-11",
       "start_date": "2027-03-12"
     },
     {
@@ -2837,7 +2803,7 @@
       "cs_lead": "Marta Marron",
       "account": "Sanitas",
       "created": "2026-02-26",
-      "close_date": "2026-03-06",
+      "close_date": "2027-03-06",
       "start_date": "2027-03-04"
     },
     {
@@ -3451,23 +3417,6 @@
       "created": "2025-12-21",
       "close_date": "2026-02-13",
       "start_date": "2026-02-01"
-    },
-    {
-      "id": "006Sa00000XhrCXIAZ",
-      "name": "2026-U-SegurcaixaAdeslas- Upgrade to 50,000 Tier",
-      "type": "Upsell",
-      "stage": "Opportunity identified",
-      "is_closed": false,
-      "is_won": false,
-      "probability": 10.0,
-      "amount": 16800.0,
-      "arr": 16800.0,
-      "owner": "Marta Marron",
-      "cs_lead": "",
-      "account": "SegurCaixa Adeslas",
-      "created": "2025-12-21",
-      "close_date": "2026-04-01",
-      "start_date": "2026-04-01"
     },
     {
       "id": "006Sa00000XYPfQIAX",
@@ -4440,8 +4389,8 @@
     },
     {
       "id": "006Sa00000Q3y2LIAR",
-      "name": "2026-R-Occident-Spain: CA (WA) - Upsell - 100K Maus",
-      "type": "Renewal",
+      "name": "2026-U-Occident-Spain: CA (WA) - Upsell 100K MAUs",
+      "type": "Upsell",
       "stage": "Closed Won",
       "is_closed": true,
       "is_won": true,
