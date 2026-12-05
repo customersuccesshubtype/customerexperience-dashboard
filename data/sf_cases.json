@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 15:57 UTC",
+  "last_updated": "2026-12-05 16:22 UTC",
   "cases": [
     {
       "id": "500Sa00001D5BngIAF",
@@ -27,9 +27,9 @@
       "id": "500Sa00001D4v9NIAR",
       "case_number": "00025598",
       "subject": "Hubtype Support Request – WISMO Flow Update",
-      "status": "New",
+      "status": "Closed",
       "priority": "Low",
-      "is_closed": false,
+      "is_closed": true,
       "is_escalated": false,
       "owner": "Aitor Casas",
       "account": "",
@@ -40,9 +40,9 @@
       "channel": "Email",
       "is_critical": "L4",
       "escalated_team": "",
-      "resolution_time": "",
+      "resolution_time": "2. 6-12h",
       "created": "2026-12-04",
-      "closed": "",
+      "closed": "2026-12-04",
       "last_modified": "2026-12-04"
     },
     {
