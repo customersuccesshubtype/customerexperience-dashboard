@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 15:39 UTC",
+  "last_updated": "2026-12-05 16:04 UTC",
   "tickets": [
     {
       "key": "PS-6938",
@@ -242,8 +242,8 @@
     {
       "key": "PS-6920",
       "summary": "[Tendam - Cortefiel] Node with contentID 'agent_wismo' not found",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marta Marron",
       "issuetype": "Bug",
       "created": "2026-12-02",
@@ -856,12 +856,12 @@
     {
       "key": "PS-6875",
       "summary": "Air Europa - Unify Portuguese language (Portugal and Brazil) as pt-PT",
-      "status": "In production",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-11-26",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
