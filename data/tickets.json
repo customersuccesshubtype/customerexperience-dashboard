@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 16:04 UTC",
+  "last_updated": "2026-12-06 16:07 UTC",
   "tickets": [
     {
       "key": "PS-6938",
@@ -242,12 +242,12 @@
     {
       "key": "PS-6920",
       "summary": "[Tendam - Cortefiel] Node with contentID 'agent_wismo' not found",
-      "status": "Done",
-      "status_category": "Done",
+      "status": "To Do",
+      "status_category": "To Do",
       "assignee": "Marta Marron",
       "issuetype": "Bug",
       "created": "2026-12-02",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "resolutiondate": "",
       "labels": [
         "Tendam",
@@ -576,12 +576,12 @@
     {
       "key": "PS-6897",
       "summary": "Air Europa - Review if we are sending all data to AVA and add the same to the Get token call",
-      "status": "In production",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-01",
-      "updated": "2026-12-03",
+      "updated": "2026-12-05",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -2841,7 +2841,7 @@
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-03",
-      "updated": "2026-11-04",
+      "updated": "2026-12-06",
       "resolutiondate": "",
       "labels": [
         "Allianz"
