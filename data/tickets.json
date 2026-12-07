@@ -1,6 +1,62 @@
 {
-  "last_updated": "2026-12-06 16:07 UTC",
+  "last_updated": "2026-12-07 20:29 UTC",
   "tickets": [
+    {
+      "key": "PS-6942",
+      "summary": "Occident - Show estimate waiting time to users in handoff message",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Marco Gallego Ropero",
+      "issuetype": "Task",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "resolutiondate": "",
+      "labels": [
+        "Occident"
+      ]
+    },
+    {
+      "key": "PS-6941",
+      "summary": "VGRS (Audi/Volkswagen): el reminder de 12h de la encuesta no respeta el opt-out ni tiene tope de reintentos",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Bug",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "resolutiondate": "",
+      "labels": [
+        "VGRS"
+      ]
+    },
+    {
+      "key": "PS-6940",
+      "summary": "Air Europa - Add tracking to user click in Consultar Reserva button \"Modificar reserva\"",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "resolutiondate": "",
+      "labels": [
+        "AirEuropa"
+      ]
+    },
+    {
+      "key": "PS-6939",
+      "summary": "Air Europa - Develop Interpret Hubtype Action for Consultar Reserva and trigger content ids \"ADD_EXTRA_WHATSAPP\" y \"CHANNEL_CHECK_IN\"",
+      "status": "Ready to Deliver",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-07",
+      "updated": "2026-12-07",
+      "resolutiondate": "",
+      "labels": [
+        "AirEuropa"
+      ]
+    },
     {
       "key": "PS-6938",
       "summary": "Ecopiezas - Revertir mensaje de puente festivo (4-8 dic) antes del miércoles 9 a las 15:20",
@@ -18,12 +74,12 @@
     {
       "key": "PS-6937",
       "summary": "Wizz Air - Review which API responses we are filtering as \"otherwise\" in the flow \"Refund Status - Response\"",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "WizzAir"
@@ -46,12 +102,12 @@
     {
       "key": "PS-6935",
       "summary": "Occident - Review if its possible to autocomplete the variable name in welcome Hubtype Template ",
-      "status": "To Do",
+      "status": "Waiting for Product",
       "status_category": "To Do",
       "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "Occident"
@@ -60,12 +116,12 @@
     {
       "key": "PS-6934",
       "summary": "Fenie Energia - At al Cliente - Send Automated Conversations to Salesforce",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-04",
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "FenieEnergia"
@@ -406,12 +462,12 @@
     {
       "key": "PS-6909",
       "summary": "Air Europa - Change the way we are showing estimated waiting time when it's more than a minute",
-      "status": "Ready for review",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-04",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -448,12 +504,12 @@
     {
       "key": "PS-6906",
       "summary": "Verisure Cita - Import default AI tools",
-      "status": "In production",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-04",
+      "updated": "2026-12-06",
       "resolutiondate": "",
       "labels": [
         "VerisureCita"
@@ -800,12 +856,12 @@
     {
       "key": "PS-6879",
       "summary": "Air Europa - Eliminate Neuraltrust Integration",
-      "status": "Ready to Deliver",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-11-27",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -1080,12 +1136,12 @@
     {
       "key": "PS-6857",
       "summary": "Jetsmart - Edit handoff nodes to include template for discarded in bulk cases",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-11-20",
-      "updated": "2026-11-23",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -1598,12 +1654,12 @@
     {
       "key": "PS-6818",
       "summary": "Air Europa - Configure variable with estimated waiting time in Flow builder",
-      "status": "Waiting for customer",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-11-17",
-      "updated": "2026-11-30",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -4741,7 +4797,7 @@
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-10-20",
-      "updated": "2026-11-11",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -5171,12 +5227,12 @@
     {
       "key": "PS-6551",
       "summary": "Ralph Lauren- check fix for timeouts syncs ",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-10-16",
-      "updated": "2026-12-02",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -6829,12 +6885,12 @@
     {
       "key": "PS-6424",
       "summary": "Verisure Spain - Reapertura de casos por contact reason en bot Funnel First",
-      "status": "Waiting for Product",
-      "status_category": "To Do",
-      "assignee": "Aitor Casas",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Marta Marron",
       "issuetype": "Task",
       "created": "2026-10-05",
-      "updated": "2026-10-29",
+      "updated": "2026-12-06",
       "resolutiondate": "",
       "labels": [
         "VerisureSpain"
@@ -13230,12 +13286,12 @@
     {
       "key": "PS-5956",
       "summary": "Sanitas Dental - CRM integration",
-      "status": "Waiting for customer",
-      "status_category": "In Progress",
+      "status": "Open",
+      "status_category": "To Do",
       "assignee": "Julieta Mezza",
       "issuetype": "Task",
       "created": "2026-07-20",
-      "updated": "2026-10-19",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "SanitasDental"
@@ -13328,12 +13384,12 @@
     {
       "key": "PS-5949",
       "summary": "Sanitas Dental - Create accounts",
-      "status": "Waiting for customer",
-      "status_category": "In Progress",
+      "status": "Open",
+      "status_category": "To Do",
       "assignee": "Julieta Mezza",
       "issuetype": "Task",
       "created": "2026-07-20",
-      "updated": "2026-10-19",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "SanitasDental"
@@ -13370,12 +13426,12 @@
     {
       "key": "PS-5946",
       "summary": "Sanitas Dental - New Sales Project ",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Open",
+      "status_category": "To Do",
       "assignee": "Julieta Mezza",
       "issuetype": "Epic",
       "created": "2026-07-20",
-      "updated": "2026-10-13",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "SanitasDental"
@@ -14899,7 +14955,7 @@
       "assignee": "Julieta Mezza",
       "issuetype": "Epic",
       "created": "2026-07-05",
-      "updated": "2026-11-11",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "Allianz"
@@ -15730,12 +15786,12 @@
     {
       "key": "PS-5770",
       "summary": "Air Europa - AVA call changes",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Julieta Mezza",
       "issuetype": "Epic",
       "created": "2026-06-17",
-      "updated": "2026-11-09",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -16583,12 +16639,12 @@
     {
       "key": "PS-5709",
       "summary": "Air Europa - Add values to AVA call (2)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Waiting for customer",
+      "status_category": "In Progress",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-06-05",
-      "updated": "2026-12-03",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
@@ -37975,7 +38031,7 @@
       "assignee": "Adrià Sastre",
       "issuetype": "Epic",
       "created": "2025-05-26",
-      "updated": "2026-11-16",
+      "updated": "2026-12-07",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
