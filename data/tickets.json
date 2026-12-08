@@ -1,6 +1,34 @@
 {
-  "last_updated": "2026-12-07 20:29 UTC",
+  "last_updated": "2026-12-08 19:17 UTC",
   "tickets": [
+    {
+      "key": "PS-6944",
+      "summary": "[Assegur] Handoff del AI agent sin texto visible y plantilla de campaña de prueba rompe el enrutamiento",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "resolutiondate": "",
+      "labels": [
+        "Assegur"
+      ]
+    },
+    {
+      "key": "PS-6943",
+      "summary": "VGRS - Campañas click to WhatsApp",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Task",
+      "created": "2026-12-08",
+      "updated": "2026-12-08",
+      "resolutiondate": "",
+      "labels": [
+        "VGRS"
+      ]
+    },
     {
       "key": "PS-6942",
       "summary": "Occident - Show estimate waiting time to users in handoff message",
@@ -18,12 +46,12 @@
     {
       "key": "PS-6941",
       "summary": "VGRS (Audi/Volkswagen): el reminder de 12h de la encuesta no respeta el opt-out ni tiene tope de reintentos",
-      "status": "Ready for review",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "AI Agent Delivery",
       "issuetype": "Bug",
       "created": "2026-12-07",
-      "updated": "2026-12-07",
+      "updated": "2026-12-08",
       "resolutiondate": "",
       "labels": [
         "VGRS"
