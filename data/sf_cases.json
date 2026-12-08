@@ -1,6 +1,28 @@
 {
-  "last_updated": "2026-12-07 20:46 UTC",
+  "last_updated": "2026-12-08 19:31 UTC",
   "cases": [
+    {
+      "id": "500Sa00001DJ7SPIA1",
+      "case_number": "00025603",
+      "subject": "Integration Token Expiring in 30 days - Hubtype Sales Demos",
+      "status": "New",
+      "priority": "Low",
+      "is_closed": false,
+      "is_escalated": false,
+      "owner": "Aitor Casas",
+      "account": "",
+      "origin": "Inbound",
+      "type": "",
+      "feeling": "",
+      "issue_type": "",
+      "channel": "Email",
+      "is_critical": "L4",
+      "escalated_team": "",
+      "resolution_time": "",
+      "created": "2026-12-08",
+      "closed": "",
+      "last_modified": "2026-12-08"
+    },
     {
       "id": "500Sa00001DA8VlIAL",
       "case_number": "00025601",
