@@ -1,6 +1,383 @@
 {
-  "last_updated": "2026-12-09 22:00 UTC",
+  "last_updated": "2026-12-10 23:44 UTC",
   "tickets": [
+    {
+      "key": "PS-6988",
+      "summary": "Generalitat Turisme - Enable user input in webchat",
+      "status": "Waiting for customer",
+      "status_category": "In Progress",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Turisme"
+      ]
+    },
+    {
+      "key": "PS-6987",
+      "summary": "Wizz Air - Adjust RefundStatus API mapping of responses",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "WizzAir"
+      ]
+    },
+    {
+      "key": "PS-6986",
+      "summary": "Tendam - InConcert AI case summary must always be generated in Spanish",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Bug",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Tendam"
+      ]
+    },
+    {
+      "key": "PS-6985",
+      "summary": "VGED - Skoda - Actualizar bots a la última versión de Botonic",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "VGED"
+      ]
+    },
+    {
+      "key": "PS-6984",
+      "summary": "VGED - Audi - Actualizar bots a la última versión de Botonic",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "VGED"
+      ]
+    },
+    {
+      "key": "PS-6983",
+      "summary": "VGED - VW Vehículos Comerciales (LCV) - Actualizar bots a la última versión de Botonic",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "VGED"
+      ]
+    },
+    {
+      "key": "PS-6982",
+      "summary": "VGED - Volkswagen - Actualizar bots a la última versión de Botonic (1ª marca)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Marco Gallego Ropero",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "VGED"
+      ]
+    },
+    {
+      "key": "PS-6981",
+      "summary": "Epic - VGED - Actualizacion de Botonic",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Epic",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "VGED"
+      ]
+    },
+    {
+      "key": "PS-6980",
+      "summary": "Verisure ES - Eliminar bots Production, FlowBuilder_Staging, Flowbuilder_demo_AI y Hubtype_Testing (confirmado por cliente)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Lorena Sánchez-Toril Nicolás",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Verisure-ES"
+      ]
+    },
+    {
+      "key": "PS-6979",
+      "summary": "VGRS (Audi/Volkswagen): marcar como not_interested a los contactos con error 131050 de Meta",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "VGRS"
+      ]
+    },
+    {
+      "key": "PS-6978",
+      "summary": "VerisureIT - Actualizar bot de staging a la última versión de Botonic",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Verisure_IT"
+      ]
+    },
+    {
+      "key": "PS-6977",
+      "summary": "Ralph Lauren - winter campaign url params + templates",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Lorena Sánchez-Toril Nicolás",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-6976",
+      "summary": "Generalitat de Catalunya - Eliminar bots Pau (Development, PRE y Production)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Generalitat-Pau"
+      ]
+    },
+    {
+      "key": "PS-6975",
+      "summary": "Verisure FR - Eliminar bots \"Alex whatsapp inbound test\" y \"Training Bot\"",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Aitor Casas",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Verisure-FR"
+      ]
+    },
+    {
+      "key": "PS-6974",
+      "summary": "Multiasistencia - Eliminar bots MULTI_FRANCIA_PRF_PROD y MULTI_FRANCIA_PRF_STAGING",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Marta Marron",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Multiasistencia"
+      ]
+    },
+    {
+      "key": "PS-6973",
+      "summary": "Ralph Lauren - Sale period agent: deactivate Winter Sale handling (on 2 Feb)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-6972",
+      "summary": "Ralph Lauren - Sale period agent: re-activate handling for the Winter Sale (release to production on 11 Dec)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-6971",
+      "summary": "VGRS - Campaing Adjustments",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Julieta Mezza",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "VGRS"
+      ]
+    },
+    {
+      "key": "PS-6970",
+      "summary": "Fenie Energia - Actualizar FENIE_VENTAS_STAGING a la última versión de Botonic",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "FenieEnergia"
+      ]
+    },
+    {
+      "key": "PS-6969",
+      "summary": "Fenie Energia - Actualizar FENIE_ATENCION_STAGING a la última versión de Botonic",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "FenieEnergia"
+      ]
+    },
+    {
+      "key": "PS-6968",
+      "summary": "Fenie Energia - Actualizar FENIE_AT_CLIENTE_STAGING a la última versión de Botonic",
+      "status": "Waiting for info",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "FenieEnergia"
+      ]
+    },
+    {
+      "key": "PS-6967",
+      "summary": "ALLIANZ - Eliminar bot Allianz_Cognigy Staging",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "ALLIANZ"
+      ]
+    },
+    {
+      "key": "PS-6966",
+      "summary": "Assegur - Update staging bot version to 0.58",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Assegur"
+      ]
+    },
+    {
+      "key": "PS-6965",
+      "summary": "Epic - Eliminacion de bots",
+      "status": "Open",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Epic",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": []
+    },
+    {
+      "key": "PS-6964",
+      "summary": "Consum - Actualizar bot de staging a la última versión de Botonic",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Consum"
+      ]
+    },
+    {
+      "key": "PS-6963",
+      "summary": "Alsa - Actualizar bot de staging a la última versión de Botonic",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Alsa"
+      ]
+    },
+    {
+      "key": "PS-6962",
+      "summary": "Ralph Lauren -  test in staging coupon images from db to s3",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Lorena Sánchez-Toril Nicolás",
+      "issuetype": "Task",
+      "created": "2026-12-10",
+      "updated": "2026-12-10",
+      "resolutiondate": "",
+      "labels": [
+        "Internal",
+        "Ralph_Lauren"
+      ]
+    },
     {
       "key": "PS-6961",
       "summary": "Multi - santander check policies web local [internal]",
@@ -19,12 +396,12 @@
     {
       "key": "PS-6960",
       "summary": "Generalitat Turisme - Actualizar bot a Botonic 0.58 (staging primero, luego producción)",
-      "status": "Waiting for Product",
-      "status_category": "To Do",
-      "assignee": "AI Agent Delivery",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Generalitat-Turisme"
@@ -61,12 +438,12 @@
     {
       "key": "PS-6957",
       "summary": "Verisure Televentas - Actualizar bot de staging a la última versión de Botonic",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "verisure-spain-televentas"
@@ -75,12 +452,12 @@
     {
       "key": "PS-6956",
       "summary": "Soledad - Actualizar bot de staging a la última versión de Botonic",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Soledad"
@@ -89,12 +466,12 @@
     {
       "key": "PS-6955",
       "summary": "SEM - Actualizar bot de staging a la última versión de Botonic",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "SEM"
@@ -103,12 +480,12 @@
     {
       "key": "PS-6954",
       "summary": "SegurCaixa Adeslas - Actualizar bot de staging a la última versión de Botonic",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "SegurCaixaAdeslas"
@@ -117,12 +494,12 @@
     {
       "key": "PS-6953",
       "summary": "RACC START - Actualizar bot de staging a la última versión de Botonic",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "RACC_START"
@@ -131,12 +508,12 @@
     {
       "key": "PS-6952",
       "summary": "Polarier - Actualizar bot de staging a la última versión de Botonic",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Polarier"
@@ -145,12 +522,12 @@
     {
       "key": "PS-6951",
       "summary": "OptimVision - Actualizar bot de staging a la última versión de Botonic",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "OptimVision"
@@ -159,12 +536,12 @@
     {
       "key": "PS-6950",
       "summary": "ATM - Actualizar bot de staging a la última versión de Botonic",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "ATM"
@@ -269,12 +646,12 @@
     {
       "key": "PS-6942",
       "summary": "Occident - Show estimate waiting time to users in handoff message",
-      "status": "In Progress",
+      "status": "Waiting for customer",
       "status_category": "In Progress",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-07",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Occident"
@@ -395,12 +772,12 @@
     {
       "key": "PS-6933",
       "summary": "DABA - Send BSUID as fallback when phone number is hidden in Genesys message sending",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "In production",
+      "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-04",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -437,12 +814,12 @@
     {
       "key": "PS-6929",
       "summary": "AI Agent Delivery - Add reviewer",
-      "status": "Ready for review",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-03",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Internal"
@@ -565,10 +942,10 @@
       "summary": "[Tendam - Cortefiel] Node with contentID 'agent_wismo' not found",
       "status": "Done",
       "status_category": "Done",
-      "assignee": "Marta Marron",
+      "assignee": "AI Agent Delivery",
       "issuetype": "Bug",
       "created": "2026-12-02",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Tendam",
@@ -598,7 +975,7 @@
       "assignee": "Julieta Mezza",
       "issuetype": "Bug",
       "created": "2026-12-02",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Occident",
@@ -653,12 +1030,12 @@
     {
       "key": "PS-6914",
       "summary": "[WizzAir] SmartIntents API timeouts — AxiosError timeout of 10000ms exceeded (critical)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "WizzAir",
@@ -698,12 +1075,12 @@
     {
       "key": "PS-6911",
       "summary": "[JetSMART] Flow Builder node resolution failures — high-volume 'Node with id not found' errors",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-03",
+      "updated": "2026-12-11",
       "resolutiondate": "",
       "labels": [
         "JetSmart",
@@ -713,12 +1090,12 @@
     {
       "key": "PS-6910",
       "summary": "Transition 5.6 --> 6 luna",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "all_clients"
@@ -788,7 +1165,7 @@
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Retorna",
@@ -798,12 +1175,12 @@
     {
       "key": "PS-6904",
       "summary": "WizzAir - Update to 0.58 + import default AI tools",
-      "status": "Ready for review",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "WizzAir"
@@ -817,7 +1194,7 @@
       "assignee": "Francisca Martelli",
       "issuetype": "Bug",
       "created": "2026-12-01",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Retorna",
@@ -1023,12 +1400,12 @@
     {
       "key": "PS-6888",
       "summary": "Retorna - Implement Tool for \"Consultar Remesas\"",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-11-30",
-      "updated": "2026-12-02",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Retorna"
@@ -1196,7 +1573,7 @@
       "assignee": "Albert Gomariz",
       "issuetype": "Task",
       "created": "2026-11-26",
-      "updated": "2026-12-01",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Allianz"
@@ -2303,10 +2680,10 @@
       "summary": "Netberry - Create backdoor to update Nomencaltor",
       "status": "To Do",
       "status_category": "To Do",
-      "assignee": "Adrià Sastre",
+      "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-12",
-      "updated": "2026-11-16",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "NetBerry_COFA"
@@ -8372,12 +8749,12 @@
     {
       "key": "PS-6335",
       "summary": "Generalitat Turisme - Reduce webchat-button bundle size",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-09-24",
-      "updated": "2026-10-26",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Generalitat-Turisme"
@@ -8484,12 +8861,12 @@
     {
       "key": "PS-6327",
       "summary": "Reduce webchat-button bundle size",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": null,
       "issuetype": "Epic",
       "created": "2026-09-24",
-      "updated": "2026-10-14",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": []
     },
@@ -23266,12 +23643,12 @@
     {
       "key": "PS-5236",
       "summary": "Security Audit: alsa/aws (3C, 4H)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Ready for review",
+      "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-03-24",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "Internal"
@@ -40865,10 +41242,10 @@
       "summary": "Air Europa - Consultar reserva - API Review",
       "status": "Done",
       "status_category": "Done",
-      "assignee": "Julieta Mezza",
+      "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2025-04-08",
-      "updated": "2026-10-15",
+      "updated": "2026-12-10",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
