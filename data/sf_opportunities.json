@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 23:06 UTC",
+  "last_updated": "2026-12-13 22:51 UTC",
   "opportunities": [
     {
       "id": "006Sa00000unJ9MIAU",
@@ -1715,7 +1715,7 @@
       "cs_lead": "Francisca Martelli",
       "account": "Retorna",
       "created": "2026-07-17",
-      "close_date": "2026-06-10",
+      "close_date": "2027-06-10",
       "start_date": "2027-06-12"
     },
     {
@@ -1732,7 +1732,7 @@
       "cs_lead": "",
       "account": "Fenie Energia",
       "created": "2026-07-17",
-      "close_date": "2026-05-07",
+      "close_date": "2027-05-07",
       "start_date": "2027-05-04"
     },
     {
@@ -2327,7 +2327,7 @@
       "cs_lead": "Francisca Martelli",
       "account": "GUESS",
       "created": "2026-05-18",
-      "close_date": "2026-05-18",
+      "close_date": "2027-05-18",
       "start_date": "2027-04-01"
     },
     {
@@ -3286,10 +3286,10 @@
       "id": "006Sa00000Y9qQQIAZ",
       "name": "2027-R-RACC-CA(WhatsApp, Webchat)",
       "type": "Renewal",
-      "stage": "Opportunity identified",
+      "stage": "Procurement",
       "is_closed": false,
       "is_won": false,
-      "probability": 10.0,
+      "probability": 70.0,
       "amount": 167918.4,
       "arr": 167918.4,
       "owner": "Marta Marron",
