@@ -1,6 +1,28 @@
 {
-  "last_updated": "2026-12-13 22:51 UTC",
+  "last_updated": "2026-12-15 03:37 UTC",
   "cases": [
+    {
+      "id": "500Sa00001DsDMrIAN",
+      "case_number": "00025619",
+      "subject": "Incidencia en envíos",
+      "status": "Closed",
+      "priority": "Low",
+      "is_closed": true,
+      "is_escalated": false,
+      "owner": "Aitor Casas",
+      "account": "SegurCaixa Adeslas",
+      "origin": "Inbound",
+      "type": "Issue",
+      "feeling": "",
+      "issue_type": "Plantillas",
+      "channel": "Email",
+      "is_critical": "L4",
+      "escalated_team": "",
+      "resolution_time": "1. <6h",
+      "created": "2026-12-14",
+      "closed": "2026-12-14",
+      "last_modified": "2026-12-14"
+    },
     {
       "id": "500Sa00001DgEmaIAF",
       "case_number": "00025617",
@@ -702,16 +724,16 @@
       "escalated_team": "",
       "resolution_time": "5. >36h",
       "created": "2026-11-26",
-      "closed": "2026-12-09",
-      "last_modified": "2026-12-09"
+      "closed": "2026-12-14",
+      "last_modified": "2026-12-14"
     },
     {
       "id": "500Sa00001CLDcQIAX",
       "case_number": "00025575",
       "subject": "Re: Michael Kors – Knowledge base pages blocked by Akamai: proposed solution",
-      "status": "Closed",
+      "status": "Open",
       "priority": "Low",
-      "is_closed": true,
+      "is_closed": false,
       "is_escalated": false,
       "owner": "Aitor Casas",
       "account": "Michael Kors UK",
@@ -722,10 +744,10 @@
       "channel": "Email",
       "is_critical": "L4",
       "escalated_team": "",
-      "resolution_time": "5. >36h",
+      "resolution_time": "",
       "created": "2026-11-26",
-      "closed": "2026-12-11",
-      "last_modified": "2026-12-11"
+      "closed": "",
+      "last_modified": "2026-12-14"
     },
     {
       "id": "500Sa00001CKuUrIAL",
@@ -6382,9 +6404,9 @@
       "last_modified": "2026-08-31"
     },
     {
-      "id": "500Sa0000104J6nIAE",
-      "case_number": "00025284",
-      "subject": "Integration Token Expiring in 15 days - Automated Hubtype Demos",
+      "id": "500Sa0000104DkZIAU",
+      "case_number": "00025283",
+      "subject": "Integration Token Expiring in 30 days - Verisure ES",
       "status": "Closed",
       "priority": "Low",
       "is_closed": true,
@@ -6404,9 +6426,9 @@
       "last_modified": "2026-08-31"
     },
     {
-      "id": "500Sa0000104DkZIAU",
-      "case_number": "00025283",
-      "subject": "Integration Token Expiring in 30 days - Verisure ES",
+      "id": "500Sa0000104J6nIAE",
+      "case_number": "00025284",
+      "subject": "Integration Token Expiring in 15 days - Automated Hubtype Demos",
       "status": "Closed",
       "priority": "Low",
       "is_closed": true,
@@ -7504,8 +7526,8 @@
       "last_modified": "2026-08-06"
     },
     {
-      "id": "500Sa00000yDh4fIAC",
-      "case_number": "00025218",
+      "id": "500Sa00000yEAHtIAO",
+      "case_number": "00025217",
       "subject": "Password reset request",
       "status": "Closed",
       "priority": "Low",
@@ -7526,8 +7548,8 @@
       "last_modified": "2026-08-05"
     },
     {
-      "id": "500Sa00000yEAHtIAO",
-      "case_number": "00025217",
+      "id": "500Sa00000yDh4fIAC",
+      "case_number": "00025218",
       "subject": "Password reset request",
       "status": "Closed",
       "priority": "Low",
