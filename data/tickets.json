@@ -1,6 +1,146 @@
 {
-  "last_updated": "2026-12-16 02:47 UTC",
+  "last_updated": "2026-12-16 17:45 UTC",
   "tickets": [
+    {
+      "key": "PS-7053",
+      "summary": "Ralph Lauren – Compartir ficheros de tags para analizar discrepancias en sign-ups",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Marçal Garcia",
+      "issuetype": "Task",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7052",
+      "summary": "[Bot Monitor] WizzAir - S3 file deletion IAM permission error",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Task",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7051",
+      "summary": "[Bot Monitor] api-prod-jetsmart - Error getting booking (integration 400 failures)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Pep Alonso",
+      "issuetype": "Task",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7050",
+      "summary": "[Bot Monitor] Retorna - Push notification webhook timeout to Retorna API",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Task",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7049",
+      "summary": "Alsa - Revisar y completar los festivos nacionales en Desk, incluidos el 24 y el 31 de diciembre",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Aitor Casas",
+      "issuetype": "Task",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "resolutiondate": "",
+      "labels": [
+        "Alsa"
+      ]
+    },
+    {
+      "key": "PS-7048",
+      "summary": "Allianz Spain – Scan & Buy Hogar – Actualización del listado de compañías aseguradoras",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Pep Alonso",
+      "issuetype": "Task",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "resolutiondate": "",
+      "labels": [
+        "Allianz"
+      ]
+    },
+    {
+      "key": "PS-7047",
+      "summary": "Occident - Create extra staging bot for AI Agent Testing",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Marco Gallego Ropero",
+      "issuetype": "Task",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "resolutiondate": "",
+      "labels": [
+        "Occident"
+      ]
+    },
+    {
+      "key": "PS-7046",
+      "summary": "Euroriente – Evaluar la unificación de los agentes de IA en un único agente para todos los destinos",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "resolutiondate": "",
+      "labels": [
+        "Euroriente"
+      ]
+    },
+    {
+      "key": "PS-7045",
+      "summary": "Euroriente - Ensure the agent gives the prices from the knowledge base",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "resolutiondate": "",
+      "labels": [
+        "Euroriente"
+      ]
+    },
+    {
+      "key": "PS-7043",
+      "summary": "VGRS - Expanding AI Agent Capabilities for Audi and VW bots",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Julieta Mezza",
+      "issuetype": "Epic",
+      "created": "2026-12-16",
+      "updated": "2026-12-16",
+      "resolutiondate": "",
+      "labels": [
+        "VGRS"
+      ]
+    },
     {
       "key": "PS-7042",
       "summary": "RACC WhatsApp – Use the detected intent when a customer replies to a template (instead of always showing the menu)",
@@ -158,12 +298,12 @@
     {
       "key": "PS-7031",
       "summary": "Internal - Remove old internal packages",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "resolutiondate": "",
       "labels": [
         "Internal"
@@ -200,12 +340,12 @@
     {
       "key": "PS-7028",
       "summary": "Ralph Lauren - WInter campaign action ",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -298,12 +438,12 @@
     {
       "key": "PS-7021",
       "summary": "[Bot Monitor] WizzAir - Error updating contact info field: User with value: ALI HASAN",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-14",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "resolutiondate": "",
       "labels": [
         "WizzAir",
@@ -372,12 +512,12 @@
     {
       "key": "PS-7016",
       "summary": "[Bot Monitor] WizzAir - TypeError: Cannot read properties of undefined (reading 'type') (runtime_error)",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Bug",
       "created": "2026-12-14",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "resolutiondate": "",
       "labels": [
         "WizzAir",
@@ -612,12 +752,12 @@
     {
       "key": "PS-6998",
       "summary": "Multiasistencia - Actualizar MULTI_MUTUA_MAD_STAGING a la última versión de Botonic",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "APPROVED FOR PRODUCTION",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-11",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "resolutiondate": "",
       "labels": []
     },
@@ -674,12 +814,12 @@
     {
       "key": "PS-6993",
       "summary": "Michael Kors - Warranty Flow webview - Sole photo step for Shoes",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-11",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -1288,12 +1428,12 @@
     {
       "key": "PS-6947",
       "summary": "Euroriente - Revisar por qué algunos avisos de llegada se envían 3 días antes",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-09",
-      "updated": "2026-12-09",
+      "updated": "2026-12-16",
       "resolutiondate": "",
       "labels": [
         "Euroriente"
@@ -1330,12 +1470,12 @@
     {
       "key": "PS-6944",
       "summary": "[Assegur] Handoff del AI agent sin texto visible y plantilla de campaña de prueba rompe el enrutamiento",
-      "status": "Ready for review",
-      "status_category": "In Progress",
-      "assignee": "AI Agent Delivery",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Julieta Mezza",
       "issuetype": "Task",
       "created": "2026-12-08",
-      "updated": "2026-12-09",
+      "updated": "2026-12-16",
       "resolutiondate": "",
       "labels": [
         "Assegur"
@@ -1762,7 +1902,7 @@
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "resolutiondate": "",
       "labels": [
         "JetSmart",
@@ -5355,7 +5495,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-10-27",
-      "updated": "2026-10-27",
+      "updated": "2026-12-16",
       "resolutiondate": "",
       "labels": [
         "Euroriente"

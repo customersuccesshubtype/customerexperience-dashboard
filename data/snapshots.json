@@ -50139,37 +50139,62 @@
     "date": "2026-12-15"
   },
   {
-    "total_open": 218,
-    "total_done": 5193,
-    "total": 5411,
+    "total_open": 220,
+    "total_done": 5200,
+    "total": 5420,
     "by_status": {
-      "Ready for review": 57,
-      "To Do": 83,
+      "To Do": 84,
+      "Done": 4276,
+      "Ready for review": 55,
+      "In Progress": 31,
       "Open": 43,
-      "Done": 4269,
-      "In Progress": 28,
       "Closed": 924,
+      "APPROVED FOR PRODUCTION": 2,
       "Ready to Deliver": 7,
       "Waiting for customer": 16,
-      "APPROVED FOR PRODUCTION": 1,
       "Waiting for info": 1,
       "In production": 1,
       "In Review": 1
     },
     "by_assignee": {
-      "AI Agent Delivery": {
-        "open": 13,
-        "done": 114,
+      "Marçal Garcia": {
+        "open": 2,
+        "done": 2,
         "in_progress": 0
       },
+      "Adrià Sastre": {
+        "open": 13,
+        "done": 846,
+        "in_progress": 3
+      },
+      "Pep Alonso": {
+        "open": 29,
+        "done": 331,
+        "in_progress": 2
+      },
+      "Aitor Casas": {
+        "open": 1,
+        "done": 436,
+        "in_progress": 1
+      },
+      "Marco Gallego Ropero": {
+        "open": 12,
+        "done": 94,
+        "in_progress": 1
+      },
       "irene callejas": {
-        "open": 7,
+        "open": 9,
         "done": 187,
         "in_progress": 3
       },
-      "Marçal Garcia": {
-        "open": 1,
-        "done": 2,
+      "Julieta Mezza": {
+        "open": 9,
+        "done": 129,
+        "in_progress": 5
+      },
+      "AI Agent Delivery": {
+        "open": 12,
+        "done": 114,
         "in_progress": 0
       },
       "Unassigned": {
@@ -50182,49 +50207,24 @@
         "done": 183,
         "in_progress": 3
       },
-      "Marco Gallego Ropero": {
-        "open": 13,
-        "done": 93,
-        "in_progress": 0
-      },
       "Vicky Correbo": {
         "open": 4,
         "done": 34,
         "in_progress": 1
       },
       "Lorena Sánchez-Toril Nicolás": {
-        "open": 23,
-        "done": 454,
-        "in_progress": 4
+        "open": 21,
+        "done": 455,
+        "in_progress": 5
       },
       "Andrea Talal Haidar": {
         "open": 3,
         "done": 138,
         "in_progress": 1
       },
-      "Pep Alonso": {
-        "open": 29,
-        "done": 329,
-        "in_progress": 2
-      },
-      "Adrià Sastre": {
-        "open": 13,
-        "done": 844,
-        "in_progress": 3
-      },
-      "Aitor Casas": {
-        "open": 1,
-        "done": 435,
-        "in_progress": 1
-      },
       "Francisca Martelli": {
         "open": 1,
         "done": 54,
-        "in_progress": 4
-      },
-      "Julieta Mezza": {
-        "open": 8,
-        "done": 129,
         "in_progress": 4
       },
       "Albert Gomariz": {
