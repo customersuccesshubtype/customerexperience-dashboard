@@ -1,14 +1,31 @@
 {
-  "last_updated": "2026-12-15 03:37 UTC",
+  "last_updated": "2026-12-16 02:56 UTC",
   "opportunities": [
     {
-      "id": "006Sa00000uvtVlIAI",
-      "name": "2026-U-Michael Kors-New Languages-Catalán-Vasco-Gallego",
+      "id": "006Sa00000uxuFgIAI",
+      "name": "2026-U-Rag&Bone-New Languages-Spanish",
       "type": "Upsell",
       "stage": "Opportunity identified",
       "is_closed": false,
       "is_won": false,
       "probability": 10.0,
+      "amount": 600.0,
+      "arr": 1800.0,
+      "owner": "Francisca Martelli",
+      "cs_lead": "",
+      "account": "GUESS",
+      "created": "2026-12-15",
+      "close_date": "2026-12-01",
+      "start_date": "2026-12-01"
+    },
+    {
+      "id": "006Sa00000uvtVlIAI",
+      "name": "2026-U-Michael Kors-New Languages-Catalán-Vasco-Gallego",
+      "type": "Upsell",
+      "stage": "Waiting for signature",
+      "is_closed": false,
+      "is_won": false,
+      "probability": 90.0,
       "amount": 5707.5,
       "arr": 4590.0,
       "owner": "Marta Marron",
@@ -1309,23 +1326,6 @@
       "created": "2026-09-08",
       "close_date": "2027-09-08",
       "start_date": "2027-11-01"
-    },
-    {
-      "id": "006Sa00000nbMS4IAM",
-      "name": "2026-U-Rag&Bone-New Language-Spanish&Dutch",
-      "type": "Upsell",
-      "stage": "Opportunity identified",
-      "is_closed": false,
-      "is_won": false,
-      "probability": 10.0,
-      "amount": 1800.0,
-      "arr": 3600.0,
-      "owner": "Francisca Martelli",
-      "cs_lead": "",
-      "account": "GUESS",
-      "created": "2026-09-08",
-      "close_date": "2026-09-08",
-      "start_date": "2026-10-01"
     },
     {
       "id": "006Sa00000nIkGpIAK",
