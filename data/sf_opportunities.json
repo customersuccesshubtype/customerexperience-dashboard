@@ -1,6 +1,23 @@
 {
-  "last_updated": "2026-12-16 17:57 UTC",
+  "last_updated": "2026-12-17 14:22 UTC",
   "opportunities": [
+    {
+      "id": "006Sa00000v6A3uIAE",
+      "name": "2027-U-Crossing World Group-Spain- 2 additional numbers for Coexistence",
+      "type": "Upsell",
+      "stage": "Closed Won",
+      "is_closed": true,
+      "is_won": true,
+      "probability": 100.0,
+      "amount": 500.0,
+      "arr": 1200.0,
+      "owner": "Marta Marron",
+      "cs_lead": "Marta Marron",
+      "account": "Crossing World Group",
+      "created": "2026-12-17",
+      "close_date": "2026-12-17",
+      "start_date": "2027-01-15"
+    },
     {
       "id": "006Sa00000uxuFgIAI",
       "name": "2026-U-Rag&Bone-New Languages-Spanish",
@@ -2134,8 +2151,8 @@
       "is_closed": false,
       "is_won": false,
       "probability": 10.0,
-      "amount": 9337.08,
-      "arr": 9337.08,
+      "amount": 11737.08,
+      "arr": 11737.08,
       "owner": "Marta Marron",
       "cs_lead": "Wei Wu",
       "account": "Crossing World Group",
