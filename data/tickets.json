@@ -1,6 +1,48 @@
 {
-  "last_updated": "2026-12-17 13:57 UTC",
+  "last_updated": "2026-12-18 13:37 UTC",
   "tickets": [
+    {
+      "key": "PS-7062",
+      "summary": "Ralph Lauren - Identify broad-coverage AI tags and share catalogue coverage statistics",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7061",
+      "summary": "Michael Kors - warranty new modals",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Lorena Sánchez-Toril Nicolás",
+      "issuetype": "Task",
+      "created": "2026-12-17",
+      "updated": "2026-12-17",
+      "resolutiondate": "",
+      "labels": [
+        "Michael-Kors"
+      ]
+    },
+    {
+      "key": "PS-7060",
+      "summary": "TMB - Fix assistant title in Catalan (TMB webchat)",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Francisca Martelli",
+      "issuetype": "Task",
+      "created": "2026-12-17",
+      "updated": "2026-12-18",
+      "resolutiondate": "",
+      "labels": [
+        "TMB"
+      ]
+    },
     {
       "key": "PS-7059",
       "summary": "Ralph Lauren - Style Quiz",
@@ -32,12 +74,12 @@
     {
       "key": "PS-7057",
       "summary": "Rag  & Bone - Add Spanish to the bot (variables)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Ready for review",
+      "status_category": "In Progress",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Rag&Bone"
@@ -74,8 +116,8 @@
     {
       "key": "PS-7054",
       "summary": "Allianz Scan&Buy Hogar - Trackings - Capturar las características del seguro contratado",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-16",
@@ -177,7 +219,7 @@
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "resolutiondate": "",
       "labels": [
         "Occident"
@@ -186,12 +228,12 @@
     {
       "key": "PS-7046",
       "summary": "Euroriente – Evaluar la unificación de los agentes de IA en un único agente para todos los destinos",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "resolutiondate": "",
       "labels": [
         "Euroriente"
@@ -200,12 +242,12 @@
     {
       "key": "PS-7045",
       "summary": "Euroriente - Ensure the agent gives the prices from the knowledge base",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Ready for review",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Euroriente"
@@ -312,12 +354,12 @@
     {
       "key": "PS-7036",
       "summary": "Michael Kors - Handoff and queues for co-official languages",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Waiting for customer",
+      "status_category": "In Progress",
       "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -326,12 +368,12 @@
     {
       "key": "PS-7035",
       "summary": "Michael Kors - WhatsApp templates in Catalan (Meta)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Ready for review",
+      "status_category": "In Progress",
       "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -354,12 +396,12 @@
     {
       "key": "PS-7033",
       "summary": "Michael Kors - Add Catalan, Galician and Basque in Flow Builder and translate contents with AI",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Ready for review",
+      "status_category": "In Progress",
       "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -410,12 +452,12 @@
     {
       "key": "PS-7029",
       "summary": "[Bot Monitor] api-wizzair-production - Check-in/booking API 400 errors (AxiosError, ~42% error rate)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -438,8 +480,8 @@
     {
       "key": "PS-7027",
       "summary": "Jetsmart - Proyecto Agencias - Diseño de cambios con coste",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "Vicky Correbo",
       "issuetype": "Task",
       "created": "2026-12-15",
@@ -466,12 +508,12 @@
     {
       "key": "PS-7025",
       "summary": "Ralph Lauren - create meta template for Bicester 3",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -480,12 +522,12 @@
     {
       "key": "PS-7024",
       "summary": "Ralph Lauren - UTM Bicester 3",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -557,7 +599,7 @@
       "assignee": "Pep Alonso",
       "issuetype": "Bug",
       "created": "2026-12-14",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "JetSmart",
@@ -626,12 +668,12 @@
     {
       "key": "PS-7014",
       "summary": "Michael Kors - Warranty Flow webview - Design updates from Figma Review",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-14",
-      "updated": "2026-12-15",
+      "updated": "2026-12-17",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -668,12 +710,12 @@
     {
       "key": "PS-7011",
       "summary": "Alsa - AI Agent: check queue availability before agent handoff",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-14",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Alsa"
@@ -701,7 +743,7 @@
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-14",
-      "updated": "2026-12-15",
+      "updated": "2026-12-17",
       "resolutiondate": "",
       "labels": [
         "FenieEnergia"
@@ -729,7 +771,7 @@
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-14",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -757,7 +799,7 @@
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-14",
-      "updated": "2026-12-14",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -898,12 +940,12 @@
     {
       "key": "PS-6993",
       "summary": "Michael Kors - Warranty Flow webview - Sole photo step for Shoes",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-11",
-      "updated": "2026-12-16",
+      "updated": "2026-12-17",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -1317,12 +1359,12 @@
     {
       "key": "PS-6961",
       "summary": "Multi - santander check policies web local [internal]",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-09",
-      "updated": "2026-12-14",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Internal",
@@ -1750,12 +1792,12 @@
     {
       "key": "PS-6929",
       "summary": "AI Agent Delivery - Add reviewer",
-      "status": "Ready to Deliver",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-03",
-      "updated": "2026-12-10",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Internal"
@@ -2011,8 +2053,8 @@
     {
       "key": "PS-6911",
       "summary": "[Bot Monitor] JetSMART - Flow Builder node resolution failures — high-volume 'Node with id not found' errors",
-      "status": "Waiting for info",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-02",
@@ -2481,7 +2523,7 @@
       "assignee": "irene callejas",
       "issuetype": "Discovery Task",
       "created": "2026-11-27",
-      "updated": "2026-12-14",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -2518,12 +2560,12 @@
     {
       "key": "PS-6873",
       "summary": "Jetsmart - Proyecto agencias - Cambios involuntarios",
-      "status": "Ready for review",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-11-26",
-      "updated": "2026-12-14",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -3827,7 +3869,7 @@
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-11",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -3836,12 +3878,12 @@
     {
       "key": "PS-6772",
       "summary": "Jetsmart - Proyecto Agencias - Weview estado de vuelo",
-      "status": "Waiting for customer",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-11-11",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -3850,12 +3892,12 @@
     {
       "key": "PS-6771",
       "summary": "Jetsmart - Proyecto Agencias - Webview Estado de Reserva",
-      "status": "Ready for review",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-11",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -4046,12 +4088,12 @@
     {
       "key": "PS-6756",
       "summary": "Jetsmart - Identify agency type (role) at the begging of the conversation an save info in a contact info field and bot session",
-      "status": "Ready for review",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-11-09",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -5838,12 +5880,12 @@
     {
       "key": "PS-6622",
       "summary": "Michael Kors - Warranty Flow with a webview",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Marta Marron",
       "issuetype": "Epic",
       "created": "2026-10-24",
-      "updated": "2026-12-12",
+      "updated": "2026-12-17",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -24551,12 +24593,12 @@
     {
       "key": "PS-5236",
       "summary": "Security Audit: alsa/aws (3C, 4H)",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-03-24",
-      "updated": "2026-12-11",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Internal"
@@ -39547,12 +39589,12 @@
     {
       "key": "PS-4020",
       "summary": "Air Europa - Consultar Perfil - Design ",
-      "status": "In Progress",
+      "status": "In Review",
       "status_category": "In Progress",
       "assignee": "Vicky Correbo",
       "issuetype": "Task",
       "created": "2025-05-26",
-      "updated": "2026-12-15",
+      "updated": "2026-12-17",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
