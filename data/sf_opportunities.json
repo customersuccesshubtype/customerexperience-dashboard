@@ -1,6 +1,23 @@
 {
-  "last_updated": "2026-12-17 14:22 UTC",
+  "last_updated": "2026-12-18 13:53 UTC",
   "opportunities": [
+    {
+      "id": "006Sa00000v8FVjIAM",
+      "name": "2027-U-RACC-CA(WhatsApp) - Piloto Coexistence 25 líneas",
+      "type": "Upsell",
+      "stage": "Opportunity identified",
+      "is_closed": false,
+      "is_won": false,
+      "probability": 10.0,
+      "amount": 7360.0,
+      "arr": 0.0,
+      "owner": "Marta Marron",
+      "cs_lead": "",
+      "account": "RACC",
+      "created": "2026-12-17",
+      "close_date": "2027-01-31",
+      "start_date": ""
+    },
     {
       "id": "006Sa00000v6A3uIAE",
       "name": "2027-U-Crossing World Group-Spain- 2 additional numbers for Coexistence",
@@ -961,8 +978,8 @@
       "is_closed": false,
       "is_won": false,
       "probability": 70.0,
-      "amount": 87699.0,
-      "arr": 87699.0,
+      "amount": 18935.625,
+      "arr": 90891.0,
       "owner": "Marc Caballe",
       "cs_lead": "Marta Marron",
       "account": "Verisure Spain Lead Gen",
