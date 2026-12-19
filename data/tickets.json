@@ -1,6 +1,34 @@
 {
-  "last_updated": "2026-12-18 13:37 UTC",
+  "last_updated": "2026-12-19 12:55 UTC",
   "tickets": [
+    {
+      "key": "PS-7064",
+      "summary": " Create Pre-Handoff Figma QA Skill for Conversational Flows & Webviews",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Vicky Correbo",
+      "issuetype": "Task",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "resolutiondate": "",
+      "labels": [
+        "Internal"
+      ]
+    },
+    {
+      "key": "PS-7063",
+      "summary": "Michael kors - warranty spinner",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Lorena Sánchez-Toril Nicolás",
+      "issuetype": "Task",
+      "created": "2026-12-18",
+      "updated": "2026-12-18",
+      "resolutiondate": "",
+      "labels": [
+        "Michael-Kors"
+      ]
+    },
     {
       "key": "PS-7062",
       "summary": "Ralph Lauren - Identify broad-coverage AI tags and share catalogue coverage statistics",
@@ -74,8 +102,8 @@
     {
       "key": "PS-7057",
       "summary": "Rag  & Bone - Add Spanish to the bot (variables)",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "APPROVED FOR PRODUCTION",
+      "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-17",
@@ -149,7 +177,7 @@
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-16",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -550,12 +578,12 @@
     {
       "key": "PS-7022",
       "summary": "Tendam - Add specific Contact Reasons to cases discarded by bulk",
-      "status": "In production",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Tendam"
@@ -1764,12 +1792,12 @@
     {
       "key": "PS-6931",
       "summary": "Rag  & Bone - Add new languages to the bot (variables)",
-      "status": "Waiting for customer",
-      "status_category": "In Progress",
+      "status": "APPROVED FOR PRODUCTION",
+      "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-03",
-      "updated": "2026-12-09",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Rag&Bone"
@@ -1778,12 +1806,12 @@
     {
       "key": "PS-6930",
       "summary": "Guess - Add new languages to the bot (variables)",
-      "status": "Waiting for customer",
-      "status_category": "In Progress",
+      "status": "APPROVED FOR PRODUCTION",
+      "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-03",
-      "updated": "2026-12-14",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Guess"
@@ -1948,12 +1976,12 @@
     {
       "key": "PS-6918",
       "summary": "[Bot Monitor] Occident - Node with contentID 'queue_status_GC' not found",
-      "status": "Waiting for info",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Julieta Mezza",
       "issuetype": "Bug",
       "created": "2026-12-02",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "Occident",
@@ -7441,12 +7469,12 @@
     {
       "key": "PS-6501",
       "summary": "DABA - WISMO AI Agent: implement order tools and prompt (after client validates flow)",
-      "status": "Waiting for customer",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-10-13",
-      "updated": "2026-12-09",
+      "updated": "2026-12-18",
       "resolutiondate": "",
       "labels": [
         "DABA"
