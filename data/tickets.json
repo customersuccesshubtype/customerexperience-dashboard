@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 12:55 UTC",
+  "last_updated": "2026-12-20 13:00 UTC",
   "tickets": [
     {
       "key": "PS-7064",
@@ -2420,12 +2420,12 @@
     {
       "key": "PS-6886",
       "summary": "Ralph Lauren - get the product from an item ID or a link ",
-      "status": "In production",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-11-30",
-      "updated": "2026-12-17",
+      "updated": "2026-12-19",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
