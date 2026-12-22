@@ -1,6 +1,46 @@
 {
-  "last_updated": "2026-12-21 16:36 UTC",
+  "last_updated": "2026-12-22 14:47 UTC",
   "tickets": [
+    {
+      "key": "PS-7078",
+      "summary": "DABA - Review queue availability checks in AI Agent",
+      "status": "In Production Monitoring",
+      "status_category": "In Progress",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "resolutiondate": "",
+      "labels": [
+        "DABA"
+      ]
+    },
+    {
+      "key": "PS-7077",
+      "summary": "VGRS - Update bots Audi Staging and Volkswagen staging to latest bot version (0.58)",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "resolutiondate": "",
+      "labels": []
+    },
+    {
+      "key": "PS-7076",
+      "summary": "Ralph Lauren - Re Send Winter Sale Campaign",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Andrea Talal Haidar",
+      "issuetype": "Task",
+      "created": "2026-12-21",
+      "updated": "2026-12-21",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
     {
       "key": "PS-7075",
       "summary": "Euroriente – Revisar las APIs de Juniper para consultar orígenes, destinos y precios",
@@ -158,12 +198,12 @@
     {
       "key": "PS-7063",
       "summary": "Michael kors - warranty spinner",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-18",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -219,7 +259,7 @@
       "assignee": "eric",
       "issuetype": "Task",
       "created": "2026-12-17",
-      "updated": "2026-12-17",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -242,12 +282,12 @@
     {
       "key": "PS-7057",
       "summary": "Rag  & Bone - Add Spanish to the bot (variables)",
-      "status": "APPROVED FOR PRODUCTION",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-17",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Rag&Bone"
@@ -401,7 +441,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Euroriente"
@@ -410,12 +450,12 @@
     {
       "key": "PS-7045",
       "summary": "Euroriente - Ensure the agent gives the prices from the knowledge base",
-      "status": "Ready to Deliver",
-      "status_category": "In Progress",
+      "status": "In production",
+      "status_category": "Done",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Euroriente"
@@ -457,7 +497,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -471,7 +511,7 @@
       "assignee": "Marçal Garcia",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -499,7 +539,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -522,12 +562,12 @@
     {
       "key": "PS-7036",
       "summary": "Michael Kors - Handoff and queues for co-official languages",
-      "status": "Waiting for customer",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -550,12 +590,12 @@
     {
       "key": "PS-7034",
       "summary": "Michael Kors - Add new languages to the bot (variables, links and webview texts)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": null,
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-15",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -564,12 +604,12 @@
     {
       "key": "PS-7033",
       "summary": "Michael Kors - Add Catalan, Galician and Basque in Flow Builder and translate contents with AI",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -1208,10 +1248,10 @@
       "summary": "VGED - Skoda - Actualizar bots a la última versión de Botonic",
       "status": "To Do",
       "status_category": "To Do",
-      "assignee": null,
+      "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "VGED"
@@ -1222,10 +1262,10 @@
       "summary": "VGED - Audi - Actualizar bots a la última versión de Botonic",
       "status": "To Do",
       "status_category": "To Do",
-      "assignee": null,
+      "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "VGED"
@@ -1236,10 +1276,10 @@
       "summary": "VGED - VW Vehículos Comerciales (LCV) - Actualizar bots a la última versión de Botonic",
       "status": "To Do",
       "status_category": "To Do",
-      "assignee": null,
+      "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "VGED"
@@ -1932,12 +1972,12 @@
     {
       "key": "PS-6931",
       "summary": "Rag  & Bone - Add new languages to the bot (variables)",
-      "status": "APPROVED FOR PRODUCTION",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-03",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Rag&Bone"
@@ -1946,7 +1986,7 @@
     {
       "key": "PS-6930",
       "summary": "Guess - Add new languages to the bot (variables)",
-      "status": "In production",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
@@ -2241,7 +2281,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-14",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "all_clients"
@@ -2560,8 +2600,8 @@
     {
       "key": "PS-6886",
       "summary": "Ralph Lauren - get the product from an item ID or a link ",
-      "status": "In production",
-      "status_category": "Done",
+      "status": "In Production Monitoring",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-11-30",
@@ -6048,12 +6088,12 @@
     {
       "key": "PS-6622",
       "summary": "Michael Kors - Warranty Flow with a webview",
-      "status": "Waiting for customer",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Marta Marron",
       "issuetype": "Epic",
       "created": "2026-10-24",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -6431,7 +6471,7 @@
       "assignee": "Julieta Mezza",
       "issuetype": "Epic",
       "created": "2026-10-21",
-      "updated": "2026-10-28",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -24691,12 +24731,12 @@
     {
       "key": "PS-5241",
       "summary": "Security Audit: jetsmart/aws (1C, 7H)",
-      "status": "To Do",
-      "status_category": "To Do",
-      "assignee": null,
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-03-24",
-      "updated": "2026-03-26",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Internal"
