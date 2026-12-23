@@ -1,15 +1,365 @@
 {
-  "last_updated": "2026-12-22 14:47 UTC",
+  "last_updated": "2026-12-23 14:38 UTC",
   "tickets": [
     {
-      "key": "PS-7078",
-      "summary": "DABA - Review queue availability checks in AI Agent",
-      "status": "In Production Monitoring",
+      "key": "PS-7103",
+      "summary": "Desguace Paris - Desplegar bots de staging y production",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Desguaces_Paris"
+      ]
+    },
+    {
+      "key": "PS-7102",
+      "summary": "Desguace Paris - Crear Organization ID",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Desguaces_Paris"
+      ]
+    },
+    {
+      "key": "PS-7101",
+      "summary": "Desguace Paris - Phase 1",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Epic",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Desguaces_Paris"
+      ]
+    },
+    {
+      "key": "PS-7100",
+      "summary": "[Bot Monitor] Multi - Holabank - Error: Node with contentID 'REOPEN_CASE' not found",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Lorena Sánchez-Toril Nicolás",
+      "issuetype": "Bug",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7099",
+      "summary": "[Bot Monitor] Allianz ES - TypeError: Cannot set properties of undefined (setting 'feedbackStep')",
+      "status": "Waiting for info",
       "status_category": "In Progress",
+      "assignee": "Pep Alonso",
+      "issuetype": "Bug",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7098",
+      "summary": "[Bot Monitor] Allianz ES - Runtime error: TypeError 'Cannot read properties of undefined (reading map)' in webview feedback (user gets no answer)",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Pep Alonso",
+      "issuetype": "Bug",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7097",
+      "summary": "[Bot Monitor] Air Europa - Runtime error: Node with contentID 'MENU_PRINCIPAL_WA' not found (user gets no answer)",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Lorena Sánchez-Toril Nicolás",
+      "issuetype": "Bug",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7096",
+      "summary": "Ralph Lauren - Correct product carousel cards without a second agent run",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Bug",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7095",
+      "summary": "Sanitas Mayores - Actualizar bot de staging a la última versión de Botonic",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Marco Gallego Ropero",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "sanitasmayores"
+      ]
+    },
+    {
+      "key": "PS-7094",
+      "summary": "[Bot Monitor] RACC - TypeError: Cannot read properties of undefined (reading 'includes')",
+      "status": "Waiting for info",
+      "status_category": "In Progress",
+      "assignee": "Pep Alonso",
+      "issuetype": "Bug",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7093",
+      "summary": "[Bot Monitor] api-prod-air-europa - TypeError: Cannot destructure property of null params/queryStringParameters",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Bug",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7092",
+      "summary": "[Bot Monitor] Reporting - capps-prod - SFTP upload failure: put: Bad path not exist",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Bug",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7091",
+      "summary": "[Bot Monitor] api-prod-air-europa - TypeError: Cannot read properties of undefined (reading 'code') in getErrorInfo",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Bug",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7090",
+      "summary": "Ralph Lauren - Jan-Feb 2027 Campaigns",
+      "status": "Open",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Epic",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7089",
+      "summary": "Ralph Lauren - Set Up & Test Winter Sale Top Picks (7 Jan)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Andrea Talal Haidar",
+      "issuetype": "Task",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7088",
+      "summary": "Ralph Lauren - Update In-Store Barcodes (Jan-Mar 2027)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Pep Alonso",
+      "issuetype": "Task",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7087",
+      "summary": "[Bot Monitor] Occident - External API timeouts (SendConversationId / autologin hash refresh)",
+      "status": "Waiting for info",
+      "status_category": "In Progress",
+      "assignee": "Pep Alonso",
+      "issuetype": "Task",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7086",
+      "summary": "Tendam - Springfield y Women'secret Simplified: staging tiene una versión del código anterior a producción",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Task",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Tendam"
+      ]
+    },
+    {
+      "key": "PS-7085",
+      "summary": "[Bot Monitor] SegurCaixa - Error getting appointments (token invalid_grant + 422 functional errors)",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Pep Alonso",
+      "issuetype": "Task",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7084",
+      "summary": "[Bot Monitor] RACC - AxiosError 502/500 from external API calls",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Pep Alonso",
+      "issuetype": "Task",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7083",
+      "summary": "[Bot Monitor] SegurCaixa - Appointment actions failing (external API 4xx/5xx + token invalid_grant)",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Pep Alonso",
+      "issuetype": "Task",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7082",
+      "summary": "[Bot Monitor] Consum - Flow Builder campaign content retrieval fails (getNodeByContentID TypeError)",
+      "status": "Waiting for info",
+      "status_category": "In Progress",
+      "assignee": "Pep Alonso",
+      "issuetype": "Task",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7081",
+      "summary": "Alsa - Revisar fuentes, posiblemente desactualizadas",
+      "status": "To Do",
+      "status_category": "To Do",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-22",
       "updated": "2026-12-22",
+      "resolutiondate": "",
+      "labels": [
+        "Alsa"
+      ]
+    },
+    {
+      "key": "PS-7080",
+      "summary": "[Bot Monitor] Retorna - Failed to format phone number in user info retrieval",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Lorena Sánchez-Toril Nicolás",
+      "issuetype": "Bug",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7079",
+      "summary": "Ralph Lauren - Correct WhatsApp Consent to False for customers with a single message",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Marçal Garcia",
+      "issuetype": "Task",
+      "created": "2026-12-22",
+      "updated": "2026-12-22",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7078",
+      "summary": "DABA - Review queue availability checks in AI Agent",
+      "status": "In production",
+      "status_category": "Done",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-22",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -18,24 +368,26 @@
     {
       "key": "PS-7077",
       "summary": "VGRS - Update bots Audi Staging and Volkswagen staging to latest bot version (0.58)",
-      "status": "Ready for review",
-      "status_category": "In Progress",
-      "assignee": "AI Agent Delivery",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "resolutiondate": "",
-      "labels": []
+      "labels": [
+        "VGRS"
+      ]
     },
     {
       "key": "PS-7076",
       "summary": "Ralph Lauren - Re Send Winter Sale Campaign",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Andrea Talal Haidar",
       "issuetype": "Task",
       "created": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -63,7 +415,7 @@
       "assignee": null,
       "issuetype": "Bug",
       "created": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -366,12 +718,12 @@
     {
       "key": "PS-7051",
       "summary": "[Bot Monitor] api-prod-jetsmart - Error getting booking (integration 400 failures)",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "In production",
+      "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -665,7 +1017,7 @@
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -802,12 +1154,12 @@
     {
       "key": "PS-7019",
       "summary": "[Bot Monitor] JetSMART - RangeError: Invalid language tag: es- in formatCurrency (BookingHandler.getPayment)",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "In production",
+      "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Bug",
       "created": "2026-12-14",
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "JetSmart",
@@ -974,12 +1326,12 @@
     {
       "key": "PS-7007",
       "summary": "Jetsmart - Proyecto Agencias - Review if we can open webviews with booking details filled, so the user don't have to put them again",
-      "status": "Ready for review",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
-      "assignee": "AI Agent Delivery",
+      "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-14",
-      "updated": "2026-12-18",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -1002,12 +1354,12 @@
     {
       "key": "PS-7005",
       "summary": "Jetsmart - Compra de tickets - Añadir en el webview buy-a-flight evento que me permita detectar cuando en una reserva se compran opcionales adicionales a los incluidos en el pack",
-      "status": "Ready for review",
-      "status_category": "In Progress",
-      "assignee": "AI Agent Delivery",
+      "status": "In production",
+      "status_category": "Done",
+      "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-14",
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -1091,43 +1443,43 @@
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-11",
-      "updated": "2026-12-17",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": []
     },
     {
       "key": "PS-6997",
       "summary": "Verisure Spain - Actualizar Telecierre Staging a la última versión de Botonic",
-      "status": "Ready for review",
-      "status_category": "In Progress",
-      "assignee": "AI Agent Delivery",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-11",
-      "updated": "2026-12-15",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": []
     },
     {
       "key": "PS-6996",
       "summary": "Verisure Spain - Actualizar Confirmadas Staging a la última versión de Botonic",
-      "status": "Ready for review",
-      "status_category": "In Progress",
-      "assignee": "AI Agent Delivery",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-11",
-      "updated": "2026-12-15",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": []
     },
     {
       "key": "PS-6995",
       "summary": "Verisure Spain - Actualizar Cerradura Staging a la última versión de Botonic",
-      "status": "Ready for review",
-      "status_category": "In Progress",
-      "assignee": "AI Agent Delivery",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-11",
-      "updated": "2026-12-15",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": []
     },
@@ -1447,7 +1799,7 @@
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-10",
-      "updated": "2026-12-15",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "FenieEnergia"
@@ -1461,7 +1813,7 @@
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-10",
-      "updated": "2026-12-15",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "FenieEnergia"
@@ -1503,7 +1855,7 @@
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-10",
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Assegur"
@@ -1512,12 +1864,12 @@
     {
       "key": "PS-6965",
       "summary": "Epic - Eliminacion de bots",
-      "status": "Open",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": null,
       "issuetype": "Epic",
       "created": "2026-12-10",
-      "updated": "2026-12-10",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": []
     },
@@ -1543,7 +1895,7 @@
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-10",
-      "updated": "2026-12-16",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Alsa"
@@ -1601,7 +1953,7 @@
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-09",
-      "updated": "2026-12-15",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "RACC"
@@ -2089,7 +2441,7 @@
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-15",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Tendam"
@@ -2366,7 +2718,7 @@
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-15",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "WizzAir"
@@ -2731,7 +3083,7 @@
       "assignee": "irene callejas",
       "issuetype": "Discovery Task",
       "created": "2026-11-27",
-      "updated": "2026-12-18",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -2770,10 +3122,10 @@
       "summary": "Jetsmart - Proyecto agencias - Cambios involuntarios",
       "status": "Ready to Deliver",
       "status_category": "In Progress",
-      "assignee": "AI Agent Delivery",
+      "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-26",
-      "updated": "2026-12-18",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -4088,10 +4440,10 @@
       "summary": "Jetsmart - Proyecto Agencias - Weview estado de vuelo",
       "status": "Ready to Deliver",
       "status_category": "In Progress",
-      "assignee": "AI Agent Delivery",
+      "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-11",
-      "updated": "2026-12-18",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -4298,10 +4650,10 @@
       "summary": "Jetsmart - Identify agency type (role) at the begging of the conversation an save info in a contact info field and bot session",
       "status": "Ready to Deliver",
       "status_category": "In Progress",
-      "assignee": "AI Agent Delivery",
+      "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-09",
-      "updated": "2026-12-18",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -4513,7 +4865,7 @@
       "assignee": "irene callejas",
       "issuetype": "Bug",
       "created": "2026-11-05",
-      "updated": "2026-11-23",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -6466,12 +6818,12 @@
     {
       "key": "PS-6593",
       "summary": "Jetsmart - Proyecto Agencias",
-      "status": "In Progress",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
       "assignee": "Julieta Mezza",
       "issuetype": "Epic",
       "created": "2026-10-21",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -19874,12 +20226,12 @@
     {
       "key": "PS-5606",
       "summary": "Jetsmart - Use of @hubtype/hubtype-sdk for all Hubtype API calls",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Closed",
+      "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-05-21",
-      "updated": "2026-12-14",
+      "updated": "2026-12-22",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -34183,12 +34535,12 @@
     {
       "key": "PS-4485",
       "summary": "Estimate - Bot template improvements - Q4",
-      "status": "Open",
-      "status_category": "To Do",
+      "status": "Closed",
+      "status_category": "Done",
       "assignee": null,
       "issuetype": "Discovery Task",
       "created": "2025-10-06",
-      "updated": "2026-01-18",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Internal"
