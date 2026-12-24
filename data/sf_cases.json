@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 14:53 UTC",
+  "last_updated": "2026-12-24 14:51 UTC",
   "cases": [
     {
       "id": "500Sa00001EhJhzIAF",
@@ -150,10 +150,10 @@
       "channel": "Email",
       "is_critical": "L4",
       "escalated_team": "",
-      "resolution_time": "3. 12-24h",
+      "resolution_time": "5. >36h",
       "created": "2026-12-22",
-      "closed": "2026-12-23",
-      "last_modified": "2026-12-23"
+      "closed": "2026-12-24",
+      "last_modified": "2026-12-24"
     },
     {
       "id": "500Sa00001EaEv9IAF",
