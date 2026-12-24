@@ -1,9 +1,135 @@
 {
-  "last_updated": "2026-12-23 14:38 UTC",
+  "last_updated": "2026-12-24 14:37 UTC",
   "tickets": [
     {
-      "key": "PS-7103",
-      "summary": "Desguace Paris - Desplegar bots de staging y production",
+      "key": "PS-7123",
+      "summary": "Ralph Lauren - UTM tracking Winter Sale 7 Jan",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Lorena Sánchez-Toril Nicolás",
+      "issuetype": "Task",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7122",
+      "summary": "Ralph Lauren - \"View My Code\" still sends expired Black Friday codes",
+      "status": "In Production Monitoring",
+      "status_category": "In Progress",
+      "assignee": "irene callejas",
+      "issuetype": "Bug",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7121",
+      "summary": "Internal - Remove user input from main bot logs and obfuscate sensitive data",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Pep Alonso",
+      "issuetype": "Task",
+      "created": "2026-12-24",
+      "updated": "2026-12-24",
+      "resolutiondate": "",
+      "labels": [
+        "Internal"
+      ]
+    },
+    {
+      "key": "PS-7120",
+      "summary": "Assegur - Migrate bot to @hubtype/bot-core",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Marco Gallego Ropero",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "resolutiondate": "",
+      "labels": [
+        "Assegur"
+      ]
+    },
+    {
+      "key": "PS-7119",
+      "summary": "Retorna - Reduce repeated knowledge base searches in the AI agent prompt (nice to have)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Retorna"
+      ]
+    },
+    {
+      "key": "PS-7118",
+      "summary": "Internal - Automatically deploy middlewares when a PR changes middleware code",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Pep Alonso",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Internal"
+      ]
+    },
+    {
+      "key": "PS-7117",
+      "summary": "Internal - Notify middleware deploys in Slack and skip bot deploy for middleware-only PRs",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Pep Alonso",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Internal"
+      ]
+    },
+    {
+      "key": "PS-7116",
+      "summary": "Guess - Move Spain AI agent to GPT-6 Luna and monitor (proposed 11 January)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Guess"
+      ]
+    },
+    {
+      "key": "PS-7115",
+      "summary": "TMB - Move AI agent to GPT-6 Luna and monitor (proposed 11 January)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "TMB"
+      ]
+    },
+    {
+      "key": "PS-7114",
+      "summary": "Rag&Bone - Migrate to @hubtype/salesforce",
       "status": "To Do",
       "status_category": "To Do",
       "assignee": null,
@@ -12,15 +138,169 @@
       "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
+        "Internal"
+      ]
+    },
+    {
+      "key": "PS-7113",
+      "summary": "Guess - Migrate to @hubtype/salesforce",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Internal"
+      ]
+    },
+    {
+      "key": "PS-7112",
+      "summary": "Fenie Ventas - Migrate to @hubtype/salesforce",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Internal"
+      ]
+    },
+    {
+      "key": "PS-7111",
+      "summary": "Fenie Atencion Cliente - Migrate to @hubtype/salesforce",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Internal"
+      ]
+    },
+    {
+      "key": "PS-7110",
+      "summary": "Fenie Atencion - Migrate to @hubtype/salesforce",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Internal"
+      ]
+    },
+    {
+      "key": "PS-7109",
+      "summary": "Salesforce integration - Migrate bots to @hubtype/salesforce",
+      "status": "Open",
+      "status_category": "To Do",
+      "assignee": "Adrià Sastre",
+      "issuetype": "Epic",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Internal"
+      ]
+    },
+    {
+      "key": "PS-7108",
+      "summary": "Quality Conversation Insights December 2026",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7107",
+      "summary": "Customer Support Insights December 2026",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Marta Marron",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7106",
+      "summary": "Conversational Insights December 2026",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Marta Marron",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7105",
+      "summary": "Ralph Lauren Insights December 2026",
+      "status": "Open",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Epic",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
+    {
+      "key": "PS-7104",
+      "summary": "Michael Kors - Move AI agents to GPT-6 Luna and monitor (mid-January)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-23",
+      "resolutiondate": "",
+      "labels": [
+        "Michael-Kors"
+      ]
+    },
+    {
+      "key": "PS-7103",
+      "summary": "Desguace Paris - Desplegar bots de staging y production",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Marco Gallego Ropero",
+      "issuetype": "Task",
+      "created": "2026-12-23",
+      "updated": "2026-12-24",
+      "resolutiondate": "",
+      "labels": [
         "Desguaces_Paris"
       ]
     },
     {
       "key": "PS-7102",
       "summary": "Desguace Paris - Crear Organization ID",
-      "status": "To Do",
-      "status_category": "To Do",
-      "assignee": null,
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-12-23",
       "updated": "2026-12-23",
@@ -60,12 +340,12 @@
     {
       "key": "PS-7099",
       "summary": "[Bot Monitor] Allianz ES - TypeError: Cannot set properties of undefined (setting 'feedbackStep')",
-      "status": "Waiting for info",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Bug",
       "created": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -79,7 +359,7 @@
       "assignee": "Pep Alonso",
       "issuetype": "Bug",
       "created": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -130,12 +410,12 @@
     {
       "key": "PS-7094",
       "summary": "[Bot Monitor] RACC - TypeError: Cannot read properties of undefined (reading 'includes')",
-      "status": "Waiting for info",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Bug",
       "created": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -191,7 +471,7 @@
       "assignee": null,
       "issuetype": "Epic",
       "created": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -205,7 +485,7 @@
       "assignee": "Andrea Talal Haidar",
       "issuetype": "Task",
       "created": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -214,12 +494,12 @@
     {
       "key": "PS-7088",
       "summary": "Ralph Lauren - Update In-Store Barcodes (Jan-Mar 2027)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In production",
+      "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-22",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -233,7 +513,7 @@
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-22",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -242,8 +522,8 @@
     {
       "key": "PS-7086",
       "summary": "Tendam - Springfield y Women'secret Simplified: staging tiene una versión del código anterior a producción",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-22",
@@ -261,7 +541,7 @@
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-22",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -275,7 +555,7 @@
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-22",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -289,7 +569,7 @@
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-22",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -303,7 +583,7 @@
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-22",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -410,12 +690,12 @@
     {
       "key": "PS-7074",
       "summary": "Ralph Lauren - Campaigns: raw First Name placeholder sent to contacts with no name",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Closed",
+      "status_category": "Done",
       "assignee": null,
       "issuetype": "Bug",
       "created": "2026-12-21",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -426,10 +706,10 @@
       "summary": "DABA - B2B - WISMO",
       "status": "To Do",
       "status_category": "To Do",
-      "assignee": null,
+      "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -704,12 +984,12 @@
     {
       "key": "PS-7052",
       "summary": "[Bot Monitor] WizzAir - S3 file deletion IAM permission error",
-      "status": "Waiting for Product",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-21",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -718,12 +998,12 @@
     {
       "key": "PS-7051",
       "summary": "[Bot Monitor] api-prod-jetsmart - Error getting booking (integration 400 failures)",
-      "status": "In production",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -844,12 +1124,12 @@
     {
       "key": "PS-7041",
       "summary": "Ralph Lauren - Brand fan audience analysis (roadmap)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -886,12 +1166,12 @@
     {
       "key": "PS-7038",
       "summary": "Ralph Lauren - AI-generated push campaign experiment (roadmap)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -1154,12 +1434,12 @@
     {
       "key": "PS-7019",
       "summary": "[Bot Monitor] JetSMART - RangeError: Invalid language tag: es- in formatCurrency (BookingHandler.getPayment)",
-      "status": "In production",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Bug",
       "created": "2026-12-14",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "JetSmart",
@@ -1354,12 +1634,12 @@
     {
       "key": "PS-7005",
       "summary": "Jetsmart - Compra de tickets - Añadir en el webview buy-a-flight evento que me permita detectar cuando en una reserva se compran opcionales adicionales a los incluidos en el pack",
-      "status": "In production",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-14",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -2301,7 +2581,7 @@
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-04",
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "FenieEnergia"
@@ -2478,12 +2758,12 @@
     {
       "key": "PS-6920",
       "summary": "[Bot Monitor] Tendam - Cortefiel - Node with contentID 'agent_wismo' not found",
-      "status": "Done",
-      "status_category": "Done",
+      "status": "Ready for review",
+      "status_category": "In Progress",
       "assignee": "AI Agent Delivery",
       "issuetype": "Bug",
       "created": "2026-12-02",
-      "updated": "2026-12-15",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "Tendam",
@@ -2633,7 +2913,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "all_clients"
@@ -6440,12 +6720,12 @@
     {
       "key": "PS-6622",
       "summary": "Michael Kors - Warranty Flow with a webview",
-      "status": "Ready for review",
+      "status": "Waiting for customer",
       "status_category": "In Progress",
       "assignee": "Marta Marron",
       "issuetype": "Epic",
       "created": "2026-10-24",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Michael-Kors"
@@ -6454,12 +6734,12 @@
     {
       "key": "PS-6619",
       "summary": "Allianz Scan&Buy Auto - Alias de dominio + certificado ACM en CloudFront (bloqueada por Allianz)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Waiting for customer",
+      "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-10-23",
-      "updated": "2026-10-28",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Allianz"
@@ -6468,12 +6748,12 @@
     {
       "key": "PS-6618",
       "summary": "Allianz Scan&Buy Auto - Dominio de Allianz: definición y registro CNAME de validación ACM",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Waiting for customer",
+      "status_category": "In Progress",
       "assignee": "Adrià Sastre",
       "issuetype": "Task",
       "created": "2026-10-23",
-      "updated": "2026-11-29",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Allianz"
@@ -7567,12 +7847,12 @@
     {
       "key": "PS-6538",
       "summary": "Ralph Lauren - Onboarding Flow re-design",
-      "status": "Waiting for customer",
+      "status": "In Progress",
       "status_category": "In Progress",
       "assignee": "Andrea Talal Haidar",
       "issuetype": "Task",
       "created": "2026-10-15",
-      "updated": "2026-12-21",
+      "updated": "2026-12-23",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -13046,12 +13326,12 @@
     {
       "key": "PS-6130",
       "summary": "Redesign V2.0 - Forms component (inputs) redesign & incorporation into the CCL",
-      "status": "Ready for review",
+      "status": "In Review",
       "status_category": "In Progress",
       "assignee": "Vicky Correbo",
       "issuetype": "Task",
       "created": "2026-08-26",
-      "updated": "2026-12-21",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "Internal"
