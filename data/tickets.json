@@ -1,6 +1,34 @@
 {
-  "last_updated": "2026-12-24 14:37 UTC",
+  "last_updated": "2026-12-25 14:30 UTC",
   "tickets": [
+    {
+      "key": "PS-7125",
+      "summary": "RACC Seguro de Viaje: el bot no responde cuando el usuario contesta \"gracias\" tras la template de consentimiento",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": null,
+      "issuetype": "Bug",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "resolutiondate": "",
+      "labels": [
+        "RACC"
+      ]
+    },
+    {
+      "key": "PS-7124",
+      "summary": "Ralph Lauren - PROD Tag Data file: add flag with WhatsApp consent given at sign-up",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Aitor Casas",
+      "issuetype": "Task",
+      "created": "2026-12-25",
+      "updated": "2026-12-25",
+      "resolutiondate": "",
+      "labels": [
+        "Ralph_Lauren"
+      ]
+    },
     {
       "key": "PS-7123",
       "summary": "Ralph Lauren - UTM tracking Winter Sale 7 Jan",
@@ -9,7 +37,7 @@
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-24",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -485,7 +513,7 @@
       "assignee": "Andrea Talal Haidar",
       "issuetype": "Task",
       "created": "2026-12-22",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -625,7 +653,7 @@
       "assignee": "Marçal Garcia",
       "issuetype": "Task",
       "created": "2026-12-22",
-      "updated": "2026-12-22",
+      "updated": "2026-12-25",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -975,7 +1003,7 @@
       "assignee": "Marçal Garcia",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-21",
+      "updated": "2026-12-25",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -998,12 +1026,12 @@
     {
       "key": "PS-7051",
       "summary": "[Bot Monitor] api-prod-jetsmart - Error getting booking (integration 400 failures)",
-      "status": "Done",
-      "status_category": "Done",
+      "status": "Ready for review",
+      "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-24",
+      "updated": "2026-12-25",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -1068,12 +1096,12 @@
     {
       "key": "PS-7046",
       "summary": "Euroriente – Evaluar la unificación de los agentes de IA en un único agente para todos los destinos",
-      "status": "In production",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "Euroriente"
@@ -1082,12 +1110,12 @@
     {
       "key": "PS-7045",
       "summary": "Euroriente - Ensure the agent gives the prices from the knowledge base",
-      "status": "In production",
+      "status": "Done",
       "status_category": "Done",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-22",
+      "updated": "2026-12-24",
       "resolutiondate": "",
       "labels": [
         "Euroriente"
@@ -2037,7 +2065,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-10",
-      "updated": "2026-12-11",
+      "updated": "2026-12-25",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -2679,7 +2707,7 @@
       "assignee": "Aitor Casas",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-09",
+      "updated": "2026-12-25",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
