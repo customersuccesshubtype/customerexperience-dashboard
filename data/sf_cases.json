@@ -1,6 +1,28 @@
 {
-  "last_updated": "2026-12-24 14:51 UTC",
+  "last_updated": "2026-12-25 14:47 UTC",
   "cases": [
+    {
+      "id": "500Sa00001Els9GIAR",
+      "case_number": "00025646",
+      "subject": "Translate feature",
+      "status": "Closed",
+      "priority": "Low",
+      "is_closed": true,
+      "is_escalated": false,
+      "owner": "Aitor Casas",
+      "account": "Michael Kors Group",
+      "origin": "Inbound",
+      "type": "",
+      "feeling": "",
+      "issue_type": "",
+      "channel": "Email",
+      "is_critical": "L4",
+      "escalated_team": "",
+      "resolution_time": "1. <6h",
+      "created": "2026-12-24",
+      "closed": "2026-12-24",
+      "last_modified": "2026-12-24"
+    },
     {
       "id": "500Sa00001EhJhzIAF",
       "case_number": "00025645",
@@ -841,9 +863,9 @@
       "id": "500Sa00001D3UEaIAN",
       "case_number": "00025597",
       "subject": "Re: AI analytics error 30+ days",
-      "status": "Closed",
+      "status": "Open",
       "priority": "Low",
-      "is_closed": true,
+      "is_closed": false,
       "is_escalated": false,
       "owner": "Aitor Casas",
       "account": "",
@@ -854,10 +876,10 @@
       "channel": "Email",
       "is_critical": "L4",
       "escalated_team": "",
-      "resolution_time": "5. >36h",
+      "resolution_time": "",
       "created": "2026-12-04",
-      "closed": "2026-12-23",
-      "last_modified": "2026-12-23"
+      "closed": "",
+      "last_modified": "2026-12-24"
     },
     {
       "id": "500Sa00001D3JnkIAF",
