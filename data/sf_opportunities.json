@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 14:35 UTC",
+  "last_updated": "2026-12-28 17:50 UTC",
   "opportunities": [
     {
       "id": "006Sa00000vTrEbIAK",
@@ -2978,20 +2978,20 @@
     },
     {
       "id": "006Sa00000bgwIPIAY",
-      "name": "2027-U-Occident-Spain: New languages (Galician and Vasque)",
+      "name": "2027-U-Occident-Spain: New languages (Galician and Basque)",
       "type": "Upsell",
-      "stage": "Opportunity identified",
-      "is_closed": false,
-      "is_won": false,
-      "probability": 10.0,
-      "amount": 1000.0,
-      "arr": 2400.0,
+      "stage": "Closed Won",
+      "is_closed": true,
+      "is_won": true,
+      "probability": 100.0,
+      "amount": 400.0,
+      "arr": 1200.0,
       "owner": "Julieta Mezza",
       "cs_lead": "Marta Marron",
       "account": "Occident",
       "created": "2026-03-03",
-      "close_date": "2027-02-01",
-      "start_date": "2027-02-18"
+      "close_date": "2026-12-28",
+      "start_date": "2026-12-18"
     },
     {
       "id": "006Sa00000bgh3IIAQ",
