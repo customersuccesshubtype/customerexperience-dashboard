@@ -1,6 +1,91 @@
 {
-  "last_updated": "2026-12-27 14:12 UTC",
+  "last_updated": "2026-12-28 17:28 UTC",
   "tickets": [
+    {
+      "key": "PS-7131",
+      "summary": "VGRS - data update (process answer) to returning users",
+      "status": "In Review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "resolutiondate": "",
+      "labels": [
+        "VGRS"
+      ]
+    },
+    {
+      "key": "PS-7130",
+      "summary": "VGRS Audi: process_answer debe indicar qué hacer con session_closed para reenviar el lead a sftp_resume",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "resolutiondate": "",
+      "labels": [
+        "VGRS"
+      ]
+    },
+    {
+      "key": "PS-7129",
+      "summary": "Netberry COFA - Backdoor para actualizar el fichero de farmacias de guardia desde el bot",
+      "status": "Ready to Deliver",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Task",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "resolutiondate": "",
+      "labels": [
+        "NetBerry_COFA"
+      ]
+    },
+    {
+      "key": "PS-7128",
+      "summary": "[Bot Monitor] Euroriente - Invoke Error: Node with contentID 'CUSTOM-CONDITION_c89' not found",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Pep Alonso",
+      "issuetype": "Bug",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "resolutiondate": "",
+      "labels": [
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7127",
+      "summary": "[Bot Monitor] Tendam - Springfield - Node with contentID 'wismo_DELIVERED_WITH_REFUND_status' not found",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "irene callejas",
+      "issuetype": "Bug",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "resolutiondate": "",
+      "labels": [
+        "Tendam",
+        "production-error-log"
+      ]
+    },
+    {
+      "key": "PS-7126",
+      "summary": "RACC Travel - Give the member support phone when a policy question is still unresolved after 2 or 3 attempts",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-28",
+      "updated": "2026-12-28",
+      "resolutiondate": "",
+      "labels": [
+        "RACC"
+      ]
+    },
     {
       "key": "PS-7125",
       "summary": "RACC Seguro de Viaje: el bot no responde cuando el usuario contesta \"gracias\" tras la template de consentimiento",
@@ -396,12 +481,12 @@
     {
       "key": "PS-7097",
       "summary": "[Bot Monitor] Air Europa - Runtime error: Node with contentID 'MENU_PRINCIPAL_WA' not found (user gets no answer)",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "To Do",
+      "status_category": "To Do",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Bug",
       "created": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -438,12 +523,12 @@
     {
       "key": "PS-7094",
       "summary": "[Bot Monitor] RACC - TypeError: Cannot read properties of undefined (reading 'includes')",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "In production",
+      "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Bug",
       "created": "2026-12-23",
-      "updated": "2026-12-24",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -648,12 +733,12 @@
     {
       "key": "PS-7079",
       "summary": "Ralph Lauren - Correct WhatsApp Consent to False for customers with a single message",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Closed",
+      "status_category": "Done",
       "assignee": "Marçal Garcia",
       "issuetype": "Task",
       "created": "2026-12-22",
-      "updated": "2026-12-25",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -802,12 +887,12 @@
     {
       "key": "PS-7067",
       "summary": "Netberry COFA - Informar usuario sobre horarios y ubicación de Farmacias",
-      "status": "To Do",
-      "status_category": "To Do",
-      "assignee": "Julieta Mezza",
+      "status": "In Review",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "NetBerry_COFA"
@@ -830,12 +915,12 @@
     {
       "key": "PS-7065",
       "summary": "Netberry COFA - Etiquetar tickets de Zendesk cuando la conversación se escala a un agente humano",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Ready for review",
+      "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "NetBerry_COFA"
@@ -998,12 +1083,12 @@
     {
       "key": "PS-7053",
       "summary": "Ralph Lauren – Compartir ficheros de tags para analizar discrepancias en sign-ups",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Marçal Garcia",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-25",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -1026,12 +1111,12 @@
     {
       "key": "PS-7051",
       "summary": "[Bot Monitor] api-prod-jetsmart - Error getting booking (integration 400 failures)",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-12-16",
-      "updated": "2026-12-25",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -1348,12 +1433,12 @@
     {
       "key": "PS-7027",
       "summary": "Jetsmart - Proyecto Agencias - Diseño de cambios con coste",
-      "status": "In Progress",
+      "status": "Waiting for customer",
       "status_category": "In Progress",
       "assignee": "Vicky Correbo",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-17",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -1506,12 +1591,12 @@
     {
       "key": "PS-7016",
       "summary": "[Bot Monitor] WizzAir - TypeError: Cannot read properties of undefined (reading 'type') (runtime_error)",
-      "status": "Done",
-      "status_category": "Done",
+      "status": "Waiting for info",
+      "status_category": "In Progress",
       "assignee": "Adrià Sastre",
       "issuetype": "Bug",
       "created": "2026-12-14",
-      "updated": "2026-12-16",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "WizzAir",
@@ -2786,12 +2871,12 @@
     {
       "key": "PS-6920",
       "summary": "[Bot Monitor] Tendam - Cortefiel - Node with contentID 'agent_wismo' not found",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Bug",
       "created": "2026-12-02",
-      "updated": "2026-12-24",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "Tendam",
@@ -4732,12 +4817,12 @@
     {
       "key": "PS-6773",
       "summary": "Jetsmart - Proyecto Agencias - Webview Add SSR",
-      "status": "In Progress",
+      "status": "Waiting for customer",
       "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-11",
-      "updated": "2026-12-21",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -10124,7 +10209,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-09-29",
-      "updated": "2026-10-06",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "RACC"
@@ -40488,10 +40573,10 @@
       "summary": "Air Europa - Consultar Perfil - Complex use case",
       "status": "In Progress",
       "status_category": "In Progress",
-      "assignee": "Adrià Sastre",
+      "assignee": "Julieta Mezza",
       "issuetype": "Epic",
       "created": "2025-05-26",
-      "updated": "2026-12-07",
+      "updated": "2026-12-28",
       "resolutiondate": "",
       "labels": [
         "AirEuropa"
