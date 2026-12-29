@@ -1,15 +1,195 @@
 {
-  "last_updated": "2026-12-28 17:28 UTC",
+  "last_updated": "2026-12-29 15:36 UTC",
   "tickets": [
+    {
+      "key": "PS-7144",
+      "summary": "Jetsmart - Proyecto Agencias - Completar las pruebas pendientes antes de producción",
+      "status": "Waiting for customer",
+      "status_category": "In Progress",
+      "assignee": "Julieta Mezza",
+      "issuetype": "Task",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": [
+        "JetSmart"
+      ]
+    },
+    {
+      "key": "PS-7143",
+      "summary": "Jetsmart - Proyecto Agencias - Ajustes menores del agente y de textos del flow",
+      "status": "Ready to Deliver",
+      "status_category": "In Progress",
+      "assignee": "Julieta Mezza",
+      "issuetype": "Bug",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": [
+        "JetSmart"
+      ]
+    },
+    {
+      "key": "PS-7142",
+      "summary": "Jetsmart - Proyecto Agencias - Confirmar con JetSMART los contenidos contradictorios de la KB",
+      "status": "Waiting for customer",
+      "status_category": "In Progress",
+      "assignee": "Julieta Mezza",
+      "issuetype": "Bug",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": [
+        "JetSmart"
+      ]
+    },
+    {
+      "key": "PS-7141",
+      "summary": "Jetsmart - Proyecto Agencias - El bot dice que no tiene información que sí está en la KB",
+      "status": "Ready to Deliver",
+      "status_category": "In Progress",
+      "assignee": "Julieta Mezza",
+      "issuetype": "Bug",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": [
+        "JetSmart"
+      ]
+    },
+    {
+      "key": "PS-7140",
+      "summary": "Jetsmart - Proyecto Agencias - Los formularios se contradicen sobre la misma reserva y el estado de vuelo no devuelve resultado",
+      "status": "Ready to Deliver",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Bug",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": [
+        "JetSmart"
+      ]
+    },
+    {
+      "key": "PS-7139",
+      "summary": "Jetsmart - Proyecto Agencias - El bot responde en español a mensajes en portugués e inglés",
+      "status": "Ready to Deliver",
+      "status_category": "In Progress",
+      "assignee": "Julieta Mezza",
+      "issuetype": "Bug",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": [
+        "JetSmart"
+      ]
+    },
+    {
+      "key": "PS-7138",
+      "summary": "Jetsmart - Proyecto Agencias - A veces el bot no contesta nada por un error del agente",
+      "status": "Ready to Deliver",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Bug",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": [
+        "JetSmart"
+      ]
+    },
+    {
+      "key": "PS-7137",
+      "summary": "Jetsmart - Proyecto Agencias - El intent de extras abre el formulario de compra cuando no toca",
+      "status": "Ready to Deliver",
+      "status_category": "In Progress",
+      "assignee": "Julieta Mezza",
+      "issuetype": "Bug",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": [
+        "JetSmart"
+      ]
+    },
+    {
+      "key": "PS-7136",
+      "summary": "Jetsmart - Proyecto Agencias - La segunda reserva no se verifica y cambios involuntarios envía el correo vacío",
+      "status": "Ready to Deliver",
+      "status_category": "In Progress",
+      "assignee": "AI Agent Delivery",
+      "issuetype": "Bug",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": [
+        "JetSmart"
+      ]
+    },
+    {
+      "key": "PS-7135",
+      "summary": "SegurCaixa Adeslas - Activar el cierre automático de casos inactivos (60 min) en el proyecto English del Desk",
+      "status": "Done",
+      "status_category": "Done",
+      "assignee": "Pep Alonso",
+      "issuetype": "Bug",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": [
+        "SegurCaixaAdeslas"
+      ]
+    },
+    {
+      "key": "PS-7134",
+      "summary": "Retorna - Research: AI agent err.rate - knowledge base retries",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": [
+        "Retorna"
+      ]
+    },
+    {
+      "key": "PS-7133",
+      "summary": "Verisure ES - Crear bot \"username\" en org Verisure ES",
+      "status": "In Progress",
+      "status_category": "In Progress",
+      "assignee": "Marco Gallego Ropero",
+      "issuetype": "Task",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": [
+        "VerisureSpain"
+      ]
+    },
+    {
+      "key": "PS-7132",
+      "summary": "Occident - Add Basque and Galician ",
+      "status": "Ready for review",
+      "status_category": "In Progress",
+      "assignee": "Marco Gallego Ropero",
+      "issuetype": "Task",
+      "created": "2026-12-29",
+      "updated": "2026-12-29",
+      "resolutiondate": "",
+      "labels": []
+    },
     {
       "key": "PS-7131",
       "summary": "VGRS - data update (process answer) to returning users",
-      "status": "In Review",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "AI Agent Delivery",
       "issuetype": "Task",
       "created": "2026-12-28",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "VGRS"
@@ -18,12 +198,12 @@
     {
       "key": "PS-7130",
       "summary": "VGRS Audi: process_answer debe indicar qué hacer con session_closed para reenviar el lead a sftp_resume",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-28",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "VGRS"
@@ -75,12 +255,12 @@
     {
       "key": "PS-7126",
       "summary": "RACC Travel - Give the member support phone when a policy question is still unresolved after 2 or 3 attempts",
-      "status": "In Progress",
-      "status_category": "In Progress",
+      "status": "Done",
+      "status_category": "Done",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-28",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "RACC"
@@ -178,7 +358,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "Retorna"
@@ -327,12 +507,12 @@
     {
       "key": "PS-7108",
       "summary": "Quality Conversation Insights December 2026",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -467,12 +647,12 @@
     {
       "key": "PS-7098",
       "summary": "[Bot Monitor] Allianz ES - Runtime error: TypeError 'Cannot read properties of undefined (reading map)' in webview feedback (user gets no answer)",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "APPROVED FOR PRODUCTION",
+      "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Bug",
       "created": "2026-12-23",
-      "updated": "2026-12-24",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "production-error-log"
@@ -873,12 +1053,12 @@
     {
       "key": "PS-7068",
       "summary": "Verisure Cita - Proyecto para descubrir productos con el AI Agent",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "Verisure"
@@ -887,12 +1067,12 @@
     {
       "key": "PS-7067",
       "summary": "Netberry COFA - Informar usuario sobre horarios y ubicación de Farmacias",
-      "status": "In Review",
+      "status": "Ready to Deliver",
       "status_category": "In Progress",
-      "assignee": "AI Agent Delivery",
+      "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-21",
-      "updated": "2026-12-28",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "NetBerry_COFA"
@@ -901,12 +1081,12 @@
     {
       "key": "PS-7066",
       "summary": "Netberry Cofa - Develop - Compartir con el usuario PDF de fórmulas magistrales alojado externamente",
-      "status": "Waiting for customer",
+      "status": "In Progress",
       "status_category": "In Progress",
-      "assignee": "Adrià Sastre",
+      "assignee": "Julieta Mezza",
       "issuetype": "Task",
       "created": "2026-12-21",
-      "updated": "2026-12-21",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "NetBerry_COFA"
@@ -1284,7 +1464,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-15",
-      "updated": "2026-12-23",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -2178,7 +2358,7 @@
       "assignee": "Julieta Mezza",
       "issuetype": "Task",
       "created": "2026-12-10",
-      "updated": "2026-12-14",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "VGRS"
@@ -2961,12 +3141,12 @@
     {
       "key": "PS-6914",
       "summary": "[Bot Monitor] WizzAir - SmartIntents API timeouts — AxiosError timeout of 10000ms exceeded (critical)",
-      "status": "Done",
-      "status_category": "Done",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-17",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "WizzAir",
@@ -3026,7 +3206,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-23",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "all_clients"
@@ -4227,12 +4407,12 @@
     {
       "key": "PS-6817",
       "summary": "Occident - Parelalize InicioConversacion Call",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "Closed",
+      "status_category": "Done",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-16",
-      "updated": "2026-12-21",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "Occident"
@@ -4775,12 +4955,12 @@
     {
       "key": "PS-6776",
       "summary": "Jetsmart - Proyecto agencias  Cambio de fecha con costo",
-      "status": "Open",
-      "status_category": "To Do",
+      "status": "Waiting for customer",
+      "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-11",
-      "updated": "2026-12-17",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -4789,12 +4969,12 @@
     {
       "key": "PS-6775",
       "summary": "Jetsmart - Proyecto Agencias - Cambio de nombre ",
-      "status": "Open",
-      "status_category": "To Do",
+      "status": "Waiting for customer",
+      "status_category": "In Progress",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-11",
-      "updated": "2026-12-17",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
@@ -7211,12 +7391,12 @@
     {
       "key": "PS-6593",
       "summary": "Jetsmart - Proyecto Agencias",
-      "status": "Ready to Deliver",
+      "status": "Waiting for customer",
       "status_category": "In Progress",
       "assignee": "Julieta Mezza",
       "issuetype": "Epic",
       "created": "2026-10-21",
-      "updated": "2026-12-23",
+      "updated": "2026-12-29",
       "resolutiondate": "",
       "labels": [
         "JetSmart"
