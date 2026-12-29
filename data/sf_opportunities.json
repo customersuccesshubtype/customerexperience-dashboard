@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 17:50 UTC",
+  "last_updated": "2026-12-29 15:46 UTC",
   "opportunities": [
     {
       "id": "006Sa00000vTrEbIAK",
@@ -124,17 +124,17 @@
       "id": "006Sa00000vGxD0IAK",
       "name": "2027-C-COFA-Netberry-Desarrollos Segunda Fase",
       "type": "Consultancy",
-      "stage": "Waiting for signature",
-      "is_closed": false,
-      "is_won": false,
-      "probability": 90.0,
+      "stage": "Closed Won",
+      "is_closed": true,
+      "is_won": true,
+      "probability": 100.0,
       "amount": 1620.0,
       "arr": 0.0,
       "owner": "Julieta Mezza",
       "cs_lead": "",
       "account": "Colegio Oficial de Farmacéuticos de Alicante",
       "created": "2026-12-21",
-      "close_date": "2027-01-04",
+      "close_date": "2026-12-29",
       "start_date": "2027-01-04"
     },
     {
