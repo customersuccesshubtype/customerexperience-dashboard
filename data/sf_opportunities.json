@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 15:46 UTC",
+  "last_updated": "2026-12-30 15:11 UTC",
   "opportunities": [
     {
       "id": "006Sa00000vTrEbIAK",
@@ -54,19 +54,19 @@
     },
     {
       "id": "006Sa00000vNJ5xIAG",
-      "name": "2027-R-Verisure-Cita",
+      "name": "2027-R-Verisure-Contrato Unificado",
       "type": "Renewal",
-      "stage": "Opportunity identified",
-      "is_closed": false,
-      "is_won": false,
-      "probability": 10.0,
-      "amount": 90891.0,
-      "arr": 90891.0,
-      "owner": "Marta Marron",
+      "stage": "Closed Won",
+      "is_closed": true,
+      "is_won": true,
+      "probability": 100.0,
+      "amount": 470873.7500004,
+      "arr": 470873.75,
+      "owner": "Marc Caballe",
       "cs_lead": "Marta Marron",
       "account": "Verisure Spain Lead Gen",
       "created": "2026-12-22",
-      "close_date": "2027-01-01",
+      "close_date": "2026-12-30",
       "start_date": "2027-01-01"
     },
     {
@@ -306,23 +306,6 @@
       "created": "2026-12-11",
       "close_date": "2027-11-26",
       "start_date": "2027-12-01"
-    },
-    {
-      "id": "006Sa00000uhWlxIAE",
-      "name": "2027-R-Securitas (Lead Gen)- WhatsApp Provision 2027",
-      "type": "Renewal",
-      "stage": "Closed Won",
-      "is_closed": true,
-      "is_won": true,
-      "probability": 100.0,
-      "amount": 80000.04,
-      "arr": 80000.04,
-      "owner": "Marta Marron",
-      "cs_lead": "",
-      "account": "Verisure Spain Lead Gen",
-      "created": "2026-12-10",
-      "close_date": "2026-12-14",
-      "start_date": "2027-01-01"
     },
     {
       "id": "006Sa00000uMNs9IAG",
@@ -4029,23 +4012,6 @@
       "created": "2025-10-23",
       "close_date": "2026-04-20",
       "start_date": "2026-04-18"
-    },
-    {
-      "id": "006Sa00000TT9VRIA1",
-      "name": "2027-R-Securitas Direct-LeadGen(WhatsApp)",
-      "type": "Renewal",
-      "stage": "Procurement",
-      "is_closed": false,
-      "is_won": false,
-      "probability": 70.0,
-      "amount": 190373.76,
-      "arr": 190373.76,
-      "owner": "Marta Marron",
-      "cs_lead": "Marta Marron",
-      "account": "Verisure Spain Lead Gen",
-      "created": "2025-10-22",
-      "close_date": "2026-12-22",
-      "start_date": "2027-01-01"
     },
     {
       "id": "006Sa00000TMGiAIAX",
