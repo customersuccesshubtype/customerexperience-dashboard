@@ -1,6 +1,76 @@
 {
-  "last_updated": "2026-12-29 15:36 UTC",
+  "last_updated": "2026-12-30 14:52 UTC",
   "tickets": [
+    {
+      "key": "PS-7149",
+      "summary": "TMB - Redesign the bus and metro stop search tools",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "resolutiondate": "",
+      "labels": [
+        "TMB"
+      ]
+    },
+    {
+      "key": "PS-7148",
+      "summary": "TMB - Confirm that the L2 closure notice can be removed from the bot (ended 3 December)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Francisca Martelli",
+      "issuetype": "Task",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "resolutiondate": "",
+      "labels": [
+        "TMB"
+      ]
+    },
+    {
+      "key": "PS-7147",
+      "summary": "DABA - AI agent: accept DNI answers and reduce unnecessary handoffs (candidate ready in staging)",
+      "status": "To Do",
+      "status_category": "To Do",
+      "assignee": "Francisca Martelli",
+      "issuetype": "Task",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "resolutiondate": "",
+      "labels": [
+        "DABA"
+      ]
+    },
+    {
+      "key": "PS-7146",
+      "summary": "JetSmart - Transition to GPT-6 Luna and monitor it (30 December)",
+      "status": "In Production Monitoring",
+      "status_category": "In Progress",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-30",
+      "updated": "2026-12-30",
+      "resolutiondate": "",
+      "labels": [
+        "JetSmart"
+      ]
+    },
+    {
+      "key": "PS-7145",
+      "summary": "Wizz Air - Test the transition to GPT-6 Luna and monitor it (30 December)",
+      "status": "In Production Monitoring",
+      "status_category": "In Progress",
+      "assignee": "irene callejas",
+      "issuetype": "Task",
+      "created": "2026-12-29",
+      "updated": "2026-12-30",
+      "resolutiondate": "",
+      "labels": [
+        "WizzAir"
+      ]
+    },
     {
       "key": "PS-7144",
       "summary": "Jetsmart - Proyecto Agencias - Completar las pruebas pendientes antes de producción",
@@ -149,7 +219,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "Retorna"
@@ -158,12 +228,12 @@
     {
       "key": "PS-7133",
       "summary": "Verisure ES - Crear bot \"username\" en org Verisure ES",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "Marco Gallego Ropero",
       "issuetype": "Task",
       "created": "2026-12-29",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "VerisureSpain"
@@ -179,7 +249,9 @@
       "created": "2026-12-29",
       "updated": "2026-12-29",
       "resolutiondate": "",
-      "labels": []
+      "labels": [
+        "Occident"
+      ]
     },
     {
       "key": "PS-7131",
@@ -353,12 +425,12 @@
     {
       "key": "PS-7119",
       "summary": "Retorna - Reduce repeated knowledge base searches in the AI agent prompt (nice to have)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-23",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "Retorna"
@@ -394,13 +466,13 @@
     },
     {
       "key": "PS-7116",
-      "summary": "Guess - Move Spain AI agent to GPT-6 Luna and monitor (proposed 11 January)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "summary": "Guess - Early 2027 updates: move all AI agents to GPT-6 Luna and fill the knowledge base gaps",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "Guess"
@@ -409,12 +481,12 @@
     {
       "key": "PS-7115",
       "summary": "TMB - Move AI agent to GPT-6 Luna and monitor (proposed 11 January)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Ready for review",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "TMB"
@@ -507,12 +579,12 @@
     {
       "key": "PS-7108",
       "summary": "Quality Conversation Insights December 2026",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-23",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -675,12 +747,12 @@
     {
       "key": "PS-7096",
       "summary": "Ralph Lauren - Correct product carousel cards without a second agent run",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "Ready to Deliver",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Bug",
       "created": "2026-12-23",
-      "updated": "2026-12-23",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -1053,12 +1125,12 @@
     {
       "key": "PS-7068",
       "summary": "Verisure Cita - Proyecto para descubrir productos con el AI Agent",
-      "status": "In Progress",
+      "status": "Ready for review",
       "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-21",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "Verisure"
@@ -1086,7 +1158,7 @@
       "assignee": "Julieta Mezza",
       "issuetype": "Task",
       "created": "2026-12-21",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "NetBerry_COFA"
@@ -1862,7 +1934,7 @@
       "assignee": "Lorena Sánchez-Toril Nicolás",
       "issuetype": "Task",
       "created": "2026-12-14",
-      "updated": "2026-12-15",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "DABA"
@@ -2325,12 +2397,12 @@
     {
       "key": "PS-6973",
       "summary": "Ralph Lauren - Sale period agent: deactivate Winter Sale handling (on 2 Feb)",
-      "status": "To Do",
-      "status_category": "To Do",
+      "status": "In Progress",
+      "status_category": "In Progress",
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-10",
-      "updated": "2026-12-25",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "Ralph_Lauren"
@@ -3206,7 +3278,7 @@
       "assignee": "irene callejas",
       "issuetype": "Task",
       "created": "2026-12-02",
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "all_clients"
@@ -4775,12 +4847,12 @@
     {
       "key": "PS-6789",
       "summary": "Netberry - Create backdoor to update Nomencaltor",
-      "status": "Ready for review",
-      "status_category": "In Progress",
+      "status": "To Do",
+      "status_category": "To Do",
       "assignee": "Pep Alonso",
       "issuetype": "Task",
       "created": "2026-11-12",
-      "updated": "2026-12-21",
+      "updated": "2026-12-30",
       "resolutiondate": "",
       "labels": [
         "NetBerry_COFA"
