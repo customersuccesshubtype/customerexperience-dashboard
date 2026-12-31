@@ -1,6 +1,23 @@
 {
-  "last_updated": "2026-12-30 15:11 UTC",
+  "last_updated": "2026-12-31 15:17 UTC",
   "opportunities": [
+    {
+      "id": "006Sa00000vic3zIAA",
+      "name": "2028-R-Verisure-Contrato Unificado",
+      "type": "Renewal",
+      "stage": "Opportunity identified",
+      "is_closed": false,
+      "is_won": false,
+      "probability": 10.0,
+      "amount": 470873.7500004,
+      "arr": 470873.75,
+      "owner": "Marta Marron",
+      "cs_lead": "Marta Marron",
+      "account": "Verisure Spain Lead Gen",
+      "created": "2026-12-31",
+      "close_date": "2027-12-31",
+      "start_date": "2028-01-01"
+    },
     {
       "id": "006Sa00000vTrEbIAK",
       "name": "2027-R-Daba-B2B-WhatsApp/Webchat Automation",
