@@ -1,6 +1,28 @@
 {
-  "last_updated": "2026-12-31 15:17 UTC",
+  "last_updated": "2027-01-01 15:50 UTC",
   "cases": [
+    {
+      "id": "500Sa00001FCbaXIAT",
+      "case_number": "00025669",
+      "subject": "Re: Hubtype SLA Metrics Information 31/12/2026",
+      "status": "Open",
+      "priority": "Low",
+      "is_closed": false,
+      "is_escalated": false,
+      "owner": "Aitor Casas",
+      "account": "",
+      "origin": "Inbound",
+      "type": "",
+      "feeling": "",
+      "issue_type": "",
+      "channel": "Email",
+      "is_critical": "L4",
+      "escalated_team": "",
+      "resolution_time": "",
+      "created": "2027-01-01",
+      "closed": "",
+      "last_modified": "2027-01-01"
+    },
     {
       "id": "500Sa00001F9MWSIA3",
       "case_number": "00025668",
@@ -27,9 +49,9 @@
       "id": "500Sa00001F91jjIAB",
       "case_number": "00025667",
       "subject": "URGENT!!! QUEUES CLOSED!",
-      "status": "Open",
+      "status": "Closed",
       "priority": "Low",
-      "is_closed": false,
+      "is_closed": true,
       "is_escalated": false,
       "owner": "Aitor Casas",
       "account": "Michael Kors Group",
@@ -40,10 +62,10 @@
       "channel": "Email",
       "is_critical": "L4",
       "escalated_team": "",
-      "resolution_time": "",
+      "resolution_time": "4. 24-36h",
       "created": "2026-12-31",
-      "closed": "",
-      "last_modified": "2026-12-31"
+      "closed": "2027-01-01",
+      "last_modified": "2027-01-01"
     },
     {
       "id": "500Sa00001F6ZhyIAF",
@@ -7350,9 +7372,9 @@
       "last_modified": "2026-08-31"
     },
     {
-      "id": "500Sa0000104J6nIAE",
-      "case_number": "00025284",
-      "subject": "Integration Token Expiring in 15 days - Automated Hubtype Demos",
+      "id": "500Sa0000104DkZIAU",
+      "case_number": "00025283",
+      "subject": "Integration Token Expiring in 30 days - Verisure ES",
       "status": "Closed",
       "priority": "Low",
       "is_closed": true,
@@ -7372,9 +7394,9 @@
       "last_modified": "2026-08-31"
     },
     {
-      "id": "500Sa0000104DkZIAU",
-      "case_number": "00025283",
-      "subject": "Integration Token Expiring in 30 days - Verisure ES",
+      "id": "500Sa0000104J6nIAE",
+      "case_number": "00025284",
+      "subject": "Integration Token Expiring in 15 days - Automated Hubtype Demos",
       "status": "Closed",
       "priority": "Low",
       "is_closed": true,
